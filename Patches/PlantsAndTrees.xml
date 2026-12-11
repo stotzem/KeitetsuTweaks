@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Each tweak only applies when its setting is on (see Source/PatchOperationTweak.cs). -->
+<Patch>
+
+    <!-- Tidy crop textures: rice and haygrass draw one plant per cell instead of up to four,
+         so fields look orderly. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>tidyCropTextures</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="Plant_Rice" or defName="Plant_Haygrass"]/plant/maxMeshCount</xpath>
+                <value>
+                    <maxMeshCount>1</maxMeshCount>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Anima grass never dies of old age. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>animaGrassNeverDies</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Royalty" Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="Plant_GrassAnima"]/plant/lifespanDaysPerGrowDays</xpath>
+                <value>
+                    <lifespanDaysPerGrowDays>1200</lifespanDaysPerGrowDays>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- No artificial building radius for meditation: buildings near the anima tree, nature
+         shrines and animus stones no longer weaken their meditation focus or anima grass growth. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>meditationNoArtificialBuildings</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Royalty" Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef/comps/li[@Class="CompProperties_MeditationFocus"]/offsets/li[@Class="FocusStrengthOffset_ArtificialBuildings"]/radius</xpath>
+                <value>
+                    <radius>0</radius>
+                </value>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Royalty" Class="PatchOperationReplace">
+                <xpath>/Defs/StatDef[defName="MeditationPlantGrowthOffset"]/parts/li[@Class="StatPart_ArtificialBuildingsNearbyOffset"]/radius</xpath>
+                <value>
+                    <radius>0</radius>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Gauranlen trees lose no connection strength from nearby buildings. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>gauranlenNoArtificialBuildings</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="Plant_TreeGauranlen"]/comps/li[@Class="CompProperties_TreeConnection"]/connectionLossDailyPerBuildingDistanceCurve</xpath>
+                <value>
+                    <connectionLossDailyPerBuildingDistanceCurve>
+                        <points>
+                            <li>(0,0)</li>
+                            <li>(1,0)</li>
+                        </points>
+                    </connectionLossDailyPerBuildingDistanceCurve>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Polux trees keep cleaning pollution with buildings nearby. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>poluxNoArtificialBuildings</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="Plant_TreePolux"]/comps/li[@Class="CompProperties_PollutionPump"]/disabledByArtificialBuildings</xpath>
+                <value>
+                    <disabledByArtificialBuildings>false</disabledByArtificialBuildings>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Replantable special trees: removing <minifiedDef IsNull="True" /> lets the tree inherit
+         MinifiedTree from TreeBase, so it can be extracted and replanted like other trees. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>replantableAnima</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Royalty" Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[defName="Plant_TreeAnima"]/minifiedDef</xpath>
+            </li>
+        </operations>
+    </Operation>
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>replantableGauranlen</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[defName="Plant_TreeGauranlen"]/minifiedDef</xpath>
+            </li>
+        </operations>
+    </Operation>
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>replantablePolux</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[defName="Plant_TreePolux"]/minifiedDef</xpath>
+            </li>
+        </operations>
+    </Operation>
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>replantableHarbinger</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Anomaly" Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[defName="Plant_TreeHarbinger"]/minifiedDef</xpath>
+            </li>
+        </operations>
+    </Operation>
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>replantableArchean</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Odyssey" Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[defName="Plant_TreeArchean"]/minifiedDef</xpath>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>

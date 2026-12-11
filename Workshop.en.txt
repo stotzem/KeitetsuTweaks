@@ -1,0 +1,92 @@
+Small gameplay tweaks from many different mods, bundled into one personal mod.
+Every tweak is off by default and can be switched on or adjusted in the mod settings.
+
+[h2]Tweaks[/h2]
+[h3]Items and food[/h3]
+[list]
+[*][b]Stackable chunks[/b] – stone and slag chunks stack (adjustable stack size)
+[*][b]Insect jelly isn't a meal[/b] – colonists eat cooked meals first
+[*][b]Less desirable long-term food[/b] – survival meals and pemmican stay in stock for caravans
+[*][b]Table search radius[/b] – colonists walk further to find a table (adjustable)
+[/list]
+[h3]Buildings[/h3]
+[list]
+[*][b]No default storage settings[/b] – new shelves start empty
+[*][b]Always refuel turrets[/b] – turrets are reloaded as soon as they used some ammo
+[*][b]Increased facility range[/b] – tool cabinets, vitals monitors, gene banks and other facilities link over a larger distance and through walls (adjustable)
+[*][b]Sterile tiles aren't ugly[/b] – beauty 0 instead of -1
+[/list]
+[h3]Rooms and filth[/h3]
+[list]
+[*][b]Room stat thresholds[/b] – rooms reach "impressive", "rich" or "spacious" sooner (adjustable)
+[*][b]Filth vanishes with rain and time[/b] – rain washes away all filth, old filth vanishes after about two weeks
+[/list]
+[h3]Colonists[/h3]
+[list]
+[*][b]No mood penalty for banishing[/b]
+[/list]
+[h3]Apparel[/h3]
+[list]
+[*][b]Render hair over clothing[/b] – long hair stays visible over dusters and parkas from behind
+[*][b]Wear masks with hats[/b]
+[/list]
+[h3]Plants and trees[/h3]
+[list]
+[*][b]Tidy crop textures[/b] – rice and haygrass fields look orderly
+[/list]
+[h3]Storyteller and quests[/h3]
+[list]
+[*][b]More traders and visitors with Randy[/b] – Randy sends regular caravans, visitors and orbital traders
+[*][b]More varied quest rewards[/b] – devilstrand, hyperweave, synthread, jade, leather, wool and obsidian besides gold, plasteel and uranium
+[/list]
+[h3]Royalty[/h3]
+[list]
+[*][b]Gunlinks give mortar accuracy[/b]
+[*][b]Anima grass never dies[/b]
+[*][b]Meditation ignores nearby buildings[/b] – anima tree, nature shrines and animus stones
+[*][b]Replantable anima trees[/b]
+[/list]
+[h3]Ideology[/h3]
+[list]
+[*][b]All roles are capable[/b] – roles no longer disable work, specialists may use any weapon
+[*][b]Artists are production specialists[/b] – artistic skill also qualifies for the role
+[*][b]Gauranlen trees ignore nearby buildings[/b]
+[*][b]Replantable Gauranlen trees[/b]
+[/list]
+[h3]Biotech[/h3]
+[list]
+[*][b]Larger gene banks[/b] – more genepacks per gene bank (adjustable)
+[*][b]Polux trees ignore nearby buildings[/b]
+[*][b]Replantable polux trees[/b]
+[/list]
+[h3]Anomaly[/h3]
+[list]
+[*][b]Movable anomalies[/b] – the void monolith and warped obelisks can be uninstalled, moved and taken along on a gravship
+[*][b]Replantable harbinger trees[/b]
+[*][b]Rain washes away gray flesh and revenant filth[/b] – together with "Filth vanishes with rain and time"
+[/list]
+[h3]Odyssey[/h3]
+[list]
+[*][b]Replantable archean trees[/b]
+[/list]
+
+[h2]Compatibility[/h2]
+[list]
+[*]RimWorld 1.7
+[*]Can be added to or removed from an existing save
+[*]Many tweaks are inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] by FrozenSnowFox. Don't turn on the same tweak in both mods.
+[/list]
+
+[h2]Translations[/h2]
+[list]
+[*]English
+[*]German (by me)
+[/list]
+Translations for other languages welcome - feel free to open a pull request on Codeberg!
+
+[h2]Contributing[/h2]
+Bug reports, ideas and pull requests are welcome on [url=https://codeberg.org/stotzem/KeitetsuTweaks]Codeberg[/url], or leave a comment below.
+
+License: MIT - feel free to use, modify, and share with credit
+
+[url=https://codeberg.org/stotzem/KeitetsuTweaks]Codeberg Repository / Source[/url]

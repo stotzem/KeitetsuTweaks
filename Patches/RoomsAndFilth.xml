@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Each tweak only applies when its setting is on (see Source/PatchOperationTweak.cs).
+     The room stat thresholds are changed in Source/Tweaks/RoomStatThresholds.cs. -->
+<Patch>
+
+    <!-- Filth vanishes with rain and time: rain washes away all filth, and filth that would
+         take 15 days or more to vanish on its own is gone after 14 to 15 days.
+         Water puddles keep their own timing; the Anomaly filth is a separate option. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>filthVanishes</setting>
+        <operations>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[filth][not(defName="Filth_Water" or defName="Filth_GrayFlesh" or defName="Filth_RevenantSmear" or defName="Filth_RevenantBloodPool")]/filth/rainWashes</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[filth][not(defName="Filth_Water" or defName="Filth_GrayFlesh" or defName="Filth_RevenantSmear" or defName="Filth_RevenantBloodPool")]/filth</xpath>
+                <value>
+                    <rainWashes>true</rainWashes>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef/filth/disappearsInDays[number(substring-before(., "~")) &gt;= 15]</xpath>
+                <value>
+                    <disappearsInDays>14~15</disappearsInDays>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- The same for gray flesh and revenant filth (Anomaly), on top of filthVanishes. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>filthVanishesAnomaly</setting>
+        <requires>filthVanishes</requires>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Anomaly" Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="Filth_GrayFlesh" or defName="Filth_RevenantSmear" or defName="Filth_RevenantBloodPool"]/filth/rainWashes</xpath>
+                <value>
+                    <rainWashes>true</rainWashes>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>

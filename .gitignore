@@ -1,0 +1,14 @@
+# Release zips
+/dist/
+
+# Build output of code mods
+/obj/
+/bin/
+/Assemblies/
+/Legacy/Assemblies/
+/[0-9].[0-9]*/Assemblies/
+
+# IDE files
+/.idea/
+/.vs/
+*.user

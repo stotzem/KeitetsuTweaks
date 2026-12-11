@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <KeitetsuTweaks_SettingsCategory>Keitetsu's Tweaks</KeitetsuTweaks_SettingsCategory>
+    <KeitetsuTweaks_ResetAll>Alles zurücksetzen</KeitetsuTweaks_ResetAll>
+    <KeitetsuTweaks_RestartNote>Mit * markierte Optionen wirken erst nach einem Neustart des Spiels. Fahr mit der Maus über eine Option, um Details zu sehen.</KeitetsuTweaks_RestartNote>
+    <KeitetsuTweaks_RestartNeeded>Starte das Spiel neu, damit deine Änderungen wirken.</KeitetsuTweaks_RestartNeeded>
+
+    <KeitetsuTweaks_Section_ItemsAndFood>Gegenstände und Nahrung</KeitetsuTweaks_Section_ItemsAndFood>
+    <KeitetsuTweaks_Section_Buildings>Gebäude</KeitetsuTweaks_Section_Buildings>
+    <KeitetsuTweaks_Section_RoomsAndFilth>Räume und Schmutz</KeitetsuTweaks_Section_RoomsAndFilth>
+    <KeitetsuTweaks_Section_Colonists>Kolonisten</KeitetsuTweaks_Section_Colonists>
+    <KeitetsuTweaks_Section_Apparel>Kleidung</KeitetsuTweaks_Section_Apparel>
+    <KeitetsuTweaks_Section_PlantsAndTrees>Pflanzen und Bäume</KeitetsuTweaks_Section_PlantsAndTrees>
+    <KeitetsuTweaks_Section_StorytellerAndQuests>Erzähler und Quests</KeitetsuTweaks_Section_StorytellerAndQuests>
+    <KeitetsuTweaks_Section_Royalty>Royalty</KeitetsuTweaks_Section_Royalty>
+    <KeitetsuTweaks_Section_Ideology>Ideology</KeitetsuTweaks_Section_Ideology>
+    <KeitetsuTweaks_Section_Biotech>Biotech</KeitetsuTweaks_Section_Biotech>
+    <KeitetsuTweaks_Section_Anomaly>Anomaly</KeitetsuTweaks_Section_Anomaly>
+    <KeitetsuTweaks_Section_Odyssey>Odyssey</KeitetsuTweaks_Section_Odyssey>
+
+    <!-- Items and food -->
+    <KeitetsuTweaks_stackableChunks>Stapelbare Brocken</KeitetsuTweaks_stackableChunks>
+    <KeitetsuTweaks_stackableChunks_Desc>Felsbrocken und Stahlschrott lassen sich stapeln. So passen sie in Regale und werden gemeinsam getragen.</KeitetsuTweaks_stackableChunks_Desc>
+    <KeitetsuTweaks_chunkStackLimit>Brocken pro Stapel: {0}</KeitetsuTweaks_chunkStackLimit>
+    <KeitetsuTweaks_chunkStackLimit_Desc>Wie viele Brocken auf einen Stapel passen.</KeitetsuTweaks_chunkStackLimit_Desc>
+    <KeitetsuTweaks_insectJellyIsntAMeal>Insektengelee ist keine Mahlzeit</KeitetsuTweaks_insectJellyIsntAMeal>
+    <KeitetsuTweaks_insectJellyIsntAMeal_Desc>Kolonisten behandeln Insektengelee wie schmackhafte rohe Nahrung statt wie eine leckere Mahlzeit und essen zuerst gekochte Mahlzeiten.</KeitetsuTweaks_insectJellyIsntAMeal_Desc>
+    <KeitetsuTweaks_lessDesirableLongTermFood>Weniger begehrte Vorratsnahrung</KeitetsuTweaks_lessDesirableLongTermFood>
+    <KeitetsuTweaks_lessDesirableLongTermFood_Desc>Kolonisten essen Überlebensrationen und Pemmikan nur, wenn nichts Besseres da ist. So bleiben sie für Karawanen auf Lager.</KeitetsuTweaks_lessDesirableLongTermFood_Desc>
+    <KeitetsuTweaks_tableSearchRadius>Suchradius für Tische</KeitetsuTweaks_tableSearchRadius>
+    <KeitetsuTweaks_tableSearchRadius_Desc>Kolonisten gehen weiter, um für ihre Mahlzeit einen Tisch zu finden. Wirkt sofort.</KeitetsuTweaks_tableSearchRadius_Desc>
+    <KeitetsuTweaks_tableSearchRadiusValue>Suchradius: {0} Felder</KeitetsuTweaks_tableSearchRadiusValue>
+    <KeitetsuTweaks_tableSearchRadiusValue_Desc>Wie weit Kolonisten nach einem Tisch suchen. Im Grundspiel sind es bei den meisten Nahrungsmitteln 32 Felder.</KeitetsuTweaks_tableSearchRadiusValue_Desc>
+
+    <!-- Buildings -->
+    <KeitetsuTweaks_noDefaultStorageSettings>Keine Standard-Lagereinstellungen</KeitetsuTweaks_noDefaultStorageSettings>
+    <KeitetsuTweaks_noDefaultStorageSettings_Desc>Neue Regale und andere Lagergebäude erlauben anfangs nichts, damit sie sich nicht mit beliebigen Gegenständen füllen.</KeitetsuTweaks_noDefaultStorageSettings_Desc>
+    <KeitetsuTweaks_alwaysRefuelTurrets>Geschütztürme immer nachladen</KeitetsuTweaks_alwaysRefuelTurrets>
+    <KeitetsuTweaks_alwaysRefuelTurrets_Desc>Kolonisten laden Geschütztürme nach, sobald sie etwas Munition verbraucht haben. Geschütztürme, die neue Läufe brauchen, werden bei 75 % gewartet.</KeitetsuTweaks_alwaysRefuelTurrets_Desc>
+    <KeitetsuTweaks_increasedLinkablesRange>Größere Reichweite für angeschlossene Bauwerke</KeitetsuTweaks_increasedLinkablesRange>
+    <KeitetsuTweaks_increasedLinkablesRange_Desc>Angeschlossene Bauwerke wie Werkzeugschränke, Vitalmonitore und Genbanken verbinden sich über eine größere Entfernung und durch Wände und müssen nicht mehr direkt neben ihrem Gebäude stehen. Eindämmungsgebäude aus Anomaly behalten ihre Reichweite.</KeitetsuTweaks_increasedLinkablesRange_Desc>
+    <KeitetsuTweaks_linkablesRange>Reichweite: {0} Felder</KeitetsuTweaks_linkablesRange>
+    <KeitetsuTweaks_linkablesRange_Desc>Die Entfernung, über die sich angeschlossene Bauwerke verbinden. Bauwerke mit größerer Reichweite im Grundspiel behalten diese.</KeitetsuTweaks_linkablesRange_Desc>
+    <KeitetsuTweaks_sterileTilesArentUgly>Sterile Fliesen sind nicht hässlich</KeitetsuTweaks_sterileTilesArentUgly>
+    <KeitetsuTweaks_sterileTilesArentUgly_Desc>Sterile Fliesen haben eine Attraktivität von 0 statt -1.</KeitetsuTweaks_sterileTilesArentUgly_Desc>
+    <KeitetsuTweaks_largerGeneBanks>Größere Genbanken</KeitetsuTweaks_largerGeneBanks>
+    <KeitetsuTweaks_largerGeneBanks_Desc>Genbanken fassen mehr Genpakete.</KeitetsuTweaks_largerGeneBanks_Desc>
+    <KeitetsuTweaks_geneBankCapacity>Genpakete pro Genbank: {0}</KeitetsuTweaks_geneBankCapacity>
+    <KeitetsuTweaks_geneBankCapacity_Desc>Im Grundspiel sind es 4.</KeitetsuTweaks_geneBankCapacity_Desc>
+    <KeitetsuTweaks_movableAnomalies>Bewegliche Anomalien</KeitetsuTweaks_movableAnomalies>
+    <KeitetsuTweaks_movableAnomalies_Desc>Der Monolith der Leere und die verzerrten Obelisken lassen sich in Besitz nehmen, demontieren, woanders wieder aufbauen und auf einem Gravschiff mitnehmen.</KeitetsuTweaks_movableAnomalies_Desc>
+
+    <!-- Rooms and filth -->
+    <KeitetsuTweaks_roomStatThresholds>Schwellen für Raumwerte: {0}</KeitetsuTweaks_roomStatThresholds>
+    <KeitetsuTweaks_roomStatThresholds_Desc>Skaliert den Eindruck, den Reichtum und die Attraktivität, die ein Raum für jede Stufe braucht („gut“, „sehr imposant“ …). Niedrigere Werte machen gute Räume leichter erreichbar. 100 % entspricht dem Grundspiel. Wirkt sofort.</KeitetsuTweaks_roomStatThresholds_Desc>
+    <KeitetsuTweaks_roomSpaceThresholds>Schwellen für Freiraum: {0}</KeitetsuTweaks_roomSpaceThresholds>
+    <KeitetsuTweaks_roomSpaceThresholds_Desc>Skaliert den Freiraum, den ein Raum für jede Stufe braucht. 100 % entspricht dem Grundspiel. Wirkt sofort.</KeitetsuTweaks_roomSpaceThresholds_Desc>
+    <KeitetsuTweaks_filthVanishes>Schmutz verschwindet mit Regen und Zeit</KeitetsuTweaks_filthVanishes>
+    <KeitetsuTweaks_filthVanishes_Desc>Regen wäscht jeden Schmutz weg, und Schmutz, der 15 Tage oder länger bliebe, verschwindet nach 14 bis 15 Tagen.</KeitetsuTweaks_filthVanishes_Desc>
+    <KeitetsuTweaks_filthVanishesAnomaly>Schmutz verschwindet: auch graues Fleisch und Wiedergänger-Schmutz</KeitetsuTweaks_filthVanishesAnomaly>
+    <KeitetsuTweaks_filthVanishesAnomaly_Desc>Regen wäscht auch graues Fleisch und den Schmutz von Wiedergängern weg. Wird nur angezeigt und angewendet, solange „Schmutz verschwindet mit Regen und Zeit“ an ist.</KeitetsuTweaks_filthVanishesAnomaly_Desc>
+
+    <!-- Colonists -->
+    <KeitetsuTweaks_noDebuffForBanishing>Kein Stimmungsmalus fürs Verbannen</KeitetsuTweaks_noDebuffForBanishing>
+    <KeitetsuTweaks_noDebuffForBanishing_Desc>Kolonisten, Gefangene oder gebundene Tiere zu verbannen und Leute abzuweisen, die sich anschließen wollen, drückt nicht mehr dauerhaft auf die Stimmung.</KeitetsuTweaks_noDebuffForBanishing_Desc>
+    <KeitetsuTweaks_allRolesAreCapable>Alle Rollen sind arbeitsfähig</KeitetsuTweaks_allRolesAreCapable>
+    <KeitetsuTweaks_allRolesAreCapable_Desc>Rollen einer Ideologie hindern ihre Träger nicht mehr an anderen Arbeiten, und Fernkampf- und Nahkampfspezialisten dürfen jede Waffe benutzen.</KeitetsuTweaks_allRolesAreCapable_Desc>
+    <KeitetsuTweaks_artistsAreProductionSpecialists>Künstler als Produktionsspezialisten</KeitetsuTweaks_artistsAreProductionSpecialists>
+    <KeitetsuTweaks_artistsAreProductionSpecialists_Desc>Auch eine Kunst-Fertigkeit von 6 qualifiziert für die Rolle des Produktionsspezialisten.</KeitetsuTweaks_artistsAreProductionSpecialists_Desc>
+
+    <!-- Apparel -->
+    <KeitetsuTweaks_renderHairOverClothing>Haare über der Kleidung zeichnen</KeitetsuTweaks_renderHairOverClothing>
+    <KeitetsuTweaks_renderHairOverClothing_Desc>Von hinten gesehen liegen lange Haare über Oberbekleidung wie Staubmantel und Parka, statt darunter zu verschwinden.</KeitetsuTweaks_renderHairOverClothing_Desc>
+    <KeitetsuTweaks_wearMasksWithHats>Masken mit Hüten tragen</KeitetsuTweaks_wearMasksWithHats>
+    <KeitetsuTweaks_wearMasksWithHats_Desc>Masken (Gasmaske, Kriegsmaske, Stoffmaske …) lassen sich zusammen mit einem Hut oder Helm tragen.</KeitetsuTweaks_wearMasksWithHats_Desc>
+    <KeitetsuTweaks_gunlinksGiveMortarAccuracy>Gunlinks verbessern die Mörsergenauigkeit</KeitetsuTweaks_gunlinksGiveMortarAccuracy>
+    <KeitetsuTweaks_gunlinksGiveMortarAccuracy_Desc>Ein Gunlink lässt auch Mörsergeschosse 7,5 % näher am Ziel einschlagen.</KeitetsuTweaks_gunlinksGiveMortarAccuracy_Desc>
+
+    <!-- Plants and trees -->
+    <KeitetsuTweaks_tidyCropTextures>Ordentliche Felder</KeitetsuTweaks_tidyCropTextures>
+    <KeitetsuTweaks_tidyCropTextures_Desc>Reis und Heugras zeigen eine Pflanze pro Feld statt bis zu vier, damit Felder ordentlich aussehen.</KeitetsuTweaks_tidyCropTextures_Desc>
+    <KeitetsuTweaks_animaGrassNeverDies>Animagras stirbt nie</KeitetsuTweaks_animaGrassNeverDies>
+    <KeitetsuTweaks_animaGrassNeverDies_Desc>Animagras stirbt nicht mehr an Altersschwäche.</KeitetsuTweaks_animaGrassNeverDies_Desc>
+    <KeitetsuTweaks_meditationNoArtificialBuildings>Meditation ignoriert Gebäude in der Nähe</KeitetsuTweaks_meditationNoArtificialBuildings>
+    <KeitetsuTweaks_meditationNoArtificialBuildings_Desc>Gebäude in der Nähe von Animabaum, Naturschreinen und Animussteinen schwächen deren Meditationsfokus nicht mehr und bremsen kein Animagras.</KeitetsuTweaks_meditationNoArtificialBuildings_Desc>
+    <KeitetsuTweaks_gauranlenNoArtificialBuildings>Gauralanbäume ignorieren Gebäude in der Nähe</KeitetsuTweaks_gauranlenNoArtificialBuildings>
+    <KeitetsuTweaks_gauranlenNoArtificialBuildings_Desc>Gebäude in der Nähe eines Gauralanbaums schwächen seine Verbindung nicht mehr.</KeitetsuTweaks_gauranlenNoArtificialBuildings_Desc>
+    <KeitetsuTweaks_poluxNoArtificialBuildings>Poluxbäume ignorieren Gebäude in der Nähe</KeitetsuTweaks_poluxNoArtificialBuildings>
+    <KeitetsuTweaks_poluxNoArtificialBuildings_Desc>Poluxbäume nehmen auch mit Gebäuden in der Nähe weiter Verschmutzung auf.</KeitetsuTweaks_poluxNoArtificialBuildings_Desc>
+    <KeitetsuTweaks_replantableAnima>Umpflanzbare Animabäume</KeitetsuTweaks_replantableAnima>
+    <KeitetsuTweaks_replantableAnima_Desc>Animabäume lassen sich wie andere Bäume ausgraben und umpflanzen.</KeitetsuTweaks_replantableAnima_Desc>
+    <KeitetsuTweaks_replantableGauranlen>Umpflanzbare Gauralanbäume</KeitetsuTweaks_replantableGauranlen>
+    <KeitetsuTweaks_replantableGauranlen_Desc>Gauralanbäume lassen sich wie andere Bäume ausgraben und umpflanzen.</KeitetsuTweaks_replantableGauranlen_Desc>
+    <KeitetsuTweaks_replantablePolux>Umpflanzbare Poluxbäume</KeitetsuTweaks_replantablePolux>
+    <KeitetsuTweaks_replantablePolux_Desc>Poluxbäume lassen sich wie andere Bäume ausgraben und umpflanzen.</KeitetsuTweaks_replantablePolux_Desc>
+    <KeitetsuTweaks_replantableHarbinger>Umpflanzbare Heroldbäume</KeitetsuTweaks_replantableHarbinger>
+    <KeitetsuTweaks_replantableHarbinger_Desc>Heroldbäume lassen sich wie andere Bäume ausgraben und umpflanzen.</KeitetsuTweaks_replantableHarbinger_Desc>
+    <KeitetsuTweaks_replantableArchean>Umpflanzbare Archebäume</KeitetsuTweaks_replantableArchean>
+    <KeitetsuTweaks_replantableArchean_Desc>Archebäume lassen sich wie andere Bäume ausgraben und umpflanzen.</KeitetsuTweaks_replantableArchean_Desc>
+
+    <!-- Storyteller and quests -->
+    <KeitetsuTweaks_randyFixes>Mehr Händler und Besucher bei Randy</KeitetsuTweaks_randyFixes>
+    <KeitetsuTweaks_randyFixes_Desc>Randy Random schickt auch regelmäßig Handelskarawanen, Besucher, Reisende und Orbitalhändler, wie Cassandra und Phoebe.</KeitetsuTweaks_randyFixes_Desc>
+    <KeitetsuTweaks_betterQuestRewards>Abwechslungsreichere Questbelohnungen</KeitetsuTweaks_betterQuestRewards>
+    <KeitetsuTweaks_betterQuestRewards_Desc>Große Gegenstandsbelohnungen können auch Teufelsgarn, Hypergewebe, Syngarn, Jade, gutes Leder oder Wolle oder Obsidian (Odyssey) sein, nicht nur Gold, Plastahl und Uran.</KeitetsuTweaks_betterQuestRewards_Desc>
+</LanguageData>

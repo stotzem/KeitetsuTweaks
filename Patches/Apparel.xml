@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Each tweak only applies when its setting is on (see Source/PatchOperationTweak.cs). -->
+<Patch>
+
+    <!-- Render hair over clothing: seen from behind, long hair is drawn over outer clothing
+         (dusters, parkas ...) instead of disappearing under it. Outer apparel that already
+         has its own draw data (e.g. the burka) is left alone. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>renderHairOverClothing</setting>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[apparel/layers/li="Shell"]/apparel[not(drawData)]</xpath>
+                <value>
+                    <drawData>
+                        <dataNorth>
+                            <layer>51</layer>
+                        </dataNorth>
+                    </drawData>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Wear masks with hats: masks move from the headgear layer to the eye cover layer, so
+         they can be worn together with a hat or helmet. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>wearMasksWithHats</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[apparel/layers/li="Overhead"][contains(label, "mask")]/apparel/layers</xpath>
+                <value>
+                    <layers>
+                        <li>EyeCover</li>
+                    </layers>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Gunlinks give mortar accuracy: a gunlink also makes the wearer's mortar shots land
+         7.5 % closer to the target. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>gunlinksGiveMortarAccuracy</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Royalty" Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="Apparel_Gunlink"]/equippedStatOffsets</xpath>
+                <value>
+                    <MortarMissRadiusFactor>-0.075</MortarMissRadiusFactor>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>

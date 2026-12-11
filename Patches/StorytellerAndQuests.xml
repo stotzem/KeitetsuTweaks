@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Each tweak only applies when its setting is on (see Source/PatchOperationTweak.cs). -->
+<Patch>
+
+    <!-- Randy fixes: Randy Random gets the regular trade caravans, visitors, travelers and
+         orbital traders that Cassandra and Phoebe have, with Cassandra's timing. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>randyFixes</setting>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/StorytellerDef[defName="Randy"]/comps</xpath>
+                <value>
+                    <li Class="StorytellerCompProperties_FactionInteraction">
+                        <incident>TraderCaravanArrival</incident>
+                        <minDaysPassed>5</minDaysPassed>
+                        <baseIncidentsPerYear>5</baseIncidentsPerYear>
+                        <minSpacingDays>6</minSpacingDays>
+                        <allowedTargetTags>
+                            <li>Map_PlayerHome</li>
+                        </allowedTargetTags>
+                    </li>
+                    <li Class="StorytellerCompProperties_FactionInteraction">
+                        <incident>VisitorGroup</incident>
+                        <minDaysPassed>3</minDaysPassed>
+                        <baseIncidentsPerYear>4</baseIncidentsPerYear>
+                        <minSpacingDays>5</minSpacingDays>
+                        <allowedTargetTags>
+                            <li>Map_PlayerHome</li>
+                        </allowedTargetTags>
+                    </li>
+                    <li Class="StorytellerCompProperties_FactionInteraction">
+                        <incident>TravelerGroup</incident>
+                        <minDaysPassed>1</minDaysPassed>
+                        <baseIncidentsPerYear>6</baseIncidentsPerYear>
+                        <minSpacingDays>1</minSpacingDays>
+                        <allowedTargetTags>
+                            <li>Map_PlayerHome</li>
+                        </allowedTargetTags>
+                    </li>
+                    <li Class="StorytellerCompProperties_OnOffCycle">
+                        <incident>OrbitalTraderArrival</incident>
+                        <onDays>7</onDays>
+                        <offDays>8</offDays>
+                        <numIncidentsRange>1</numIncidentsRange>
+                    </li>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Better quest rewards: large item rewards can also be devilstrand, hyperweave,
+         synthread, jade, good leather or wool, and obsidian (Odyssey), not only gold, plasteel
+         and uranium. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>betterQuestRewards</setting>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingSetMakerDef[defName="Reward_ItemsStandard"]/root[@Class="ThingSetMaker_Sum"]/options/li[minTotalMarketValue=5500]/thingSetMaker[@Class="ThingSetMaker_RandomOption"]/options</xpath>
+                <value>
+                    <li>
+                        <weight>1</weight>
+                        <thingSetMaker Class="ThingSetMaker_MarketValue">
+                            <fixedParams>
+                                <filter>
+                                    <thingDefs>
+                                        <li>DevilstrandCloth</li>
+                                    </thingDefs>
+                                </filter>
+                            </fixedParams>
+                        </thingSetMaker>
+                    </li>
+                    <li>
+                        <weight>0.5</weight>
+                        <thingSetMaker Class="ThingSetMaker_MarketValue">
+                            <fixedParams>
+                                <filter>
+                                    <thingDefs>
+                                        <li>Hyperweave</li>
+                                    </thingDefs>
+                                </filter>
+                            </fixedParams>
+                        </thingSetMaker>
+                    </li>
+                    <li>
+                        <weight>0.5</weight>
+                        <thingSetMaker Class="ThingSetMaker_MarketValue">
+                            <fixedParams>
+                                <filter>
+                                    <thingDefs>
+                                        <li>Synthread</li>
+                                    </thingDefs>
+                                </filter>
+                            </fixedParams>
+                        </thingSetMaker>
+                    </li>
+                    <li>
+                        <weight>1</weight>
+                        <thingSetMaker Class="ThingSetMaker_MarketValue">
+                            <fixedParams>
+                                <filter>
+                                    <thingDefs>
+                                        <li>Jade</li>
+                                    </thingDefs>
+                                </filter>
+                            </fixedParams>
+                        </thingSetMaker>
+                    </li>
+                    <li>
+                        <weight>1</weight>
+                        <thingSetMaker Class="ThingSetMaker_MarketValue">
+                            <fixedParams>
+                                <filter>
+                                    <categories>
+                                        <li>Leathers</li>
+                                        <li>Wools</li>
+                                    </categories>
+                                    <disallowCheaperThan>8</disallowCheaperThan>
+                                </filter>
+                            </fixedParams>
+                        </thingSetMaker>
+                    </li>
+                </value>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey" Class="PatchOperationAdd">
+                <xpath>/Defs/ThingSetMakerDef[defName="Reward_ItemsStandard"]/root[@Class="ThingSetMaker_Sum"]/options/li[minTotalMarketValue=5500]/thingSetMaker[@Class="ThingSetMaker_RandomOption"]/options</xpath>
+                <value>
+                    <li>
+                        <weight>0.5</weight>
+                        <thingSetMaker Class="ThingSetMaker_MarketValue">
+                            <fixedParams>
+                                <filter>
+                                    <thingDefs>
+                                        <li>Obsidian</li>
+                                    </thingDefs>
+                                </filter>
+                            </fixedParams>
+                        </thingSetMaker>
+                    </li>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>

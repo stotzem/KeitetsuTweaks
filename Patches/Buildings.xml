@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Each tweak only applies when its setting is on (see Source/PatchOperationTweak.cs). -->
+<Patch>
+
+    <!-- No default storage settings: new shelves and other storage buildings start empty. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>noDefaultStorageSettings</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef/building/defaultStorageSettings</xpath>
+                <value>
+                    <defaultStorageSettings>
+                        <priority>Normal</priority>
+                        <filter>
+                            <categories />
+                        </filter>
+                    </defaultStorageSettings>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Always refuel turrets: turrets are reloaded as soon as they used some of their ammo.
+         Turrets that use components or barrels as fuel are refilled at 75 %, so a single shot
+         does not use up a whole barrel. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>alwaysRefuelTurrets</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[building/turretGunDef]/comps/li[@Class="CompProperties_Refuelable"][not(fuelFilter/thingDefs/li="ComponentIndustrial" or fuelFilter/thingDefs/li="ReinforcedBarrel")]/autoRefuelPercent</xpath>
+                <value>
+                    <autoRefuelPercent>0.99</autoRefuelPercent>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[building/turretGunDef]/comps/li[@Class="CompProperties_Refuelable"][fuelFilter/thingDefs/li="ComponentIndustrial" or fuelFilter/thingDefs/li="ReinforcedBarrel"]/autoRefuelPercent</xpath>
+                <value>
+                    <autoRefuelPercent>0.75</autoRefuelPercent>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Increased linkables range: facilities (tool cabinets, vitals monitors, gene banks ...)
+         link over {linkablesRange} cells without line of sight. Anomaly containment buildings
+         keep their range, it is part of their balance. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>increasedLinkablesRange</setting>
+        <operations>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[not(defName="ElectricInhibitor" or defName="ShardInhibitor" or defName="Electroharvester" or defName="BioferriteHarvester")]/comps/li[@Class="CompProperties_Facility"]/mustBePlacedAdjacent</xpath>
+            </li>
+            <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[not(defName="ElectricInhibitor" or defName="ShardInhibitor" or defName="Electroharvester" or defName="BioferriteHarvester")]/comps/li[@Class="CompProperties_Facility"]/maxDistance[. &lt; {linkablesRange}]</xpath>
+                <match Class="PatchOperationRemove">
+                    <xpath>/Defs/ThingDef[not(defName="ElectricInhibitor" or defName="ShardInhibitor" or defName="Electroharvester" or defName="BioferriteHarvester")]/comps/li[@Class="CompProperties_Facility"]/maxDistance[. &lt; {linkablesRange}]</xpath>
+                </match>
+            </li>
+            <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[not(defName="ElectricInhibitor" or defName="ShardInhibitor" or defName="Electroharvester" or defName="BioferriteHarvester")]/comps/li[@Class="CompProperties_Facility"]/requiresLOS</xpath>
+                <match Class="PatchOperationRemove">
+                    <xpath>/Defs/ThingDef[not(defName="ElectricInhibitor" or defName="ShardInhibitor" or defName="Electroharvester" or defName="BioferriteHarvester")]/comps/li[@Class="CompProperties_Facility"]/requiresLOS</xpath>
+                </match>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[not(defName="ElectricInhibitor" or defName="ShardInhibitor" or defName="Electroharvester" or defName="BioferriteHarvester")]/comps/li[@Class="CompProperties_Facility"][not(maxDistance)]</xpath>
+                <value>
+                    <maxDistance>{linkablesRange}</maxDistance>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[not(defName="ElectricInhibitor" or defName="ShardInhibitor" or defName="Electroharvester" or defName="BioferriteHarvester")]/comps/li[@Class="CompProperties_Facility"]</xpath>
+                <value>
+                    <requiresLOS>false</requiresLOS>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Sterile tiles aren't ugly: beauty 0 instead of -1. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>sterileTilesArentUgly</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/TerrainDef[defName="SterileTile"]/statBases/Beauty</xpath>
+                <value>
+                    <Beauty>0</Beauty>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Larger gene banks: a gene bank holds {geneBankCapacity} genepacks. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>largerGeneBanks</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Biotech" Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="GeneBank"]/comps/li[@Class="CompProperties_GenepackContainer"]/maxCapacity</xpath>
+                <value>
+                    <maxCapacity>{geneBankCapacity}</maxCapacity>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Movable anomalies: the void monolith and the warped obelisks can be claimed,
+         uninstalled, reinstalled and taken along on a gravship. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>movableAnomalies</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Anomaly" Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="VoidMonolith" or @Name="WarpedObelisk"]/building/claimable</xpath>
+                <value>
+                    <claimable>true</claimable>
+                </value>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Anomaly" Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[defName="VoidMonolith" or @Name="WarpedObelisk"]/bringAlongOnGravship</xpath>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Anomaly" Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="VoidMonolith" or @Name="WarpedObelisk"]</xpath>
+                <value>
+                    <minifiedDef>MinifiedThing</minifiedDef>
+                    <thingCategories>
+                        <li>BuildingsSpecial</li>
+                    </thingCategories>
+                    <bringAlongOnGravship>true</bringAlongOnGravship>
+                </value>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Anomaly" Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="VoidMonolith" or @Name="WarpedObelisk"]/statBases</xpath>
+                <value>
+                    <Mass>100</Mass>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Each tweak only applies when its setting is on (see Source/PatchOperationTweak.cs). -->
+<Patch>
+
+    <!-- No debuff for banishing: banishing someone or turning down a joiner causes no lasting
+         mood penalty. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>noDebuffForBanishing</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThoughtDef[defName="DeniedJoining" or defName="ColonistBanished" or defName="ColonistBanishedToDie" or defName="PrisonerBanishedToDie" or defName="BondedAnimalBanished"]/durationDays</xpath>
+                <value>
+                    <durationDays>0.0001</durationDays>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- All roles are capable: ideoligion roles no longer disable work types, and the shooting
+         and melee specialists may use any weapon. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>allRolesAreCapable</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationRemove">
+                <xpath>/Defs/PreceptDef/roleDisabledWorkTags</xpath>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationRemove">
+                <xpath>/Defs/PreceptDef[defName="IdeoRole_ShootingSpecialist"]/roleEffects/li[@Class="RoleEffect_NoMeleeWeapons"]</xpath>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationRemove">
+                <xpath>/Defs/PreceptDef[defName="IdeoRole_MeleeSpecialist"]/roleEffects/li[@Class="RoleEffect_NoRangedWeapons"]</xpath>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Artists are production specialists: artistic skill 6 also qualifies for the production
+         specialist role. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>artistsAreProductionSpecialists</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationAdd">
+                <xpath>/Defs/PreceptDef[defName="IdeoRole_ProductionSpecialist"]/roleRequirements/li[@Class="RoleRequirement_MinSkillAny"]/skills</xpath>
+                <value>
+                    <Artistic>6</Artistic>
+                </value>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationAdd">
+                <xpath>/Defs/PreceptDef[defName="IdeoRole_ProductionSpecialist"]/roleRequiredWorkTagAny</xpath>
+                <value>
+                    <li>Artistic</li>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>

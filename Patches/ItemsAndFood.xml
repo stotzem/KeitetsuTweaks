@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Each tweak only applies when its setting is on (see Source/PatchOperationTweak.cs). -->
+<Patch>
+
+    <!-- Stackable chunks: stone and slag chunks stack up to {chunkStackLimit}.
+         Stacked items cannot be save-compressed, and the stack count is drawn like on other items. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>stackableChunks</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[@Name="ChunkBase"]/stackLimit</xpath>
+                <value>
+                    <stackLimit>{chunkStackLimit}</stackLimit>
+                </value>
+            </li>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[@Name="ChunkBase"]/saveCompressible</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[@Name="ChunkBase"]/passability</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[@Name="ChunkBase"]</xpath>
+                <value>
+                    <drawGUIOverlay>true</drawGUIOverlay>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Insect jelly isn't a meal: pawns no longer prefer it over cooked meals. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>insectJellyIsntAMeal</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="InsectJelly"]/ingestible/preferability</xpath>
+                <value>
+                    <preferability>RawTasty</preferability>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Less desirable long-term food: survival meals and pemmican are only eaten when nothing
+         better is around, so they stay in stock for caravans. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>lessDesirableLongTermFood</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="MealSurvivalPack" or defName="Pemmican"]/ingestible/preferability</xpath>
+                <value>
+                    <preferability>RawBad</preferability>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>
