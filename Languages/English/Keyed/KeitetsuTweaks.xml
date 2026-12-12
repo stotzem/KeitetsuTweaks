@@ -63,6 +63,8 @@
     <!-- Colonists -->
     <KeitetsuTweaks_noDebuffForBanishing>No mood penalty for banishing</KeitetsuTweaks_noDebuffForBanishing>
     <KeitetsuTweaks_noDebuffForBanishing_Desc>Banishing colonists, prisoners or bonded animals and turning down people who want to join no longer cause a lasting bad mood.</KeitetsuTweaks_noDebuffForBanishing_Desc>
+    <KeitetsuTweaks_endlessRecreation>Endless recreation</KeitetsuTweaks_endlessRecreation>
+    <KeitetsuTweaks_endlessRecreation_Desc>Idle colonists enjoy recreation instead of wandering around. Recreation stops rising at about 88 % and never becomes full, so colonists keep looking for recreation in their free time.</KeitetsuTweaks_endlessRecreation_Desc>
     <KeitetsuTweaks_allRolesAreCapable>All roles are capable</KeitetsuTweaks_allRolesAreCapable>
     <KeitetsuTweaks_allRolesAreCapable_Desc>Ideoligion roles no longer stop their holders from doing other work, and shooting and melee specialists may use any weapon.</KeitetsuTweaks_allRolesAreCapable_Desc>
     <KeitetsuTweaks_artistsAreProductionSpecialists>Artists are production specialists</KeitetsuTweaks_artistsAreProductionSpecialists>

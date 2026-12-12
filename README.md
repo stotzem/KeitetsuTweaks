@@ -1,7 +1,8 @@
 # Keitetsu's Tweaks
 
 A RimWorld 1.7 mod that bundles small gameplay tweaks from many different mods into one
-personal mod. Every tweak is off by default and is switched on or adjusted under
+personal mod. Requires [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077).
+Every tweak is off by default and is switched on or adjusted under
 **Options → Mod settings → Keitetsu's Tweaks**. Options marked with * take
 effect after a restart, the others immediately. DLC sections only show up when the DLC is active.
 
@@ -10,7 +11,7 @@ effect after a restart, the others immediately. DLC sections only show up when t
 | Items and food | stackable chunks, insect jelly isn't a meal, less desirable survival meals and pemmican, table search radius |
 | Buildings | no default storage settings, always refuel turrets, increased facility range, sterile tiles aren't ugly |
 | Rooms and filth | room stat and space thresholds, filth vanishes with rain and time |
-| Colonists | no mood penalty for banishing |
+| Colonists | no mood penalty for banishing, endless recreation |
 | Apparel | hair over clothing, masks with hats |
 | Plants and trees | tidy crop textures |
 | Storyteller and quests | more traders and visitors with Randy, more varied quest rewards |
@@ -30,11 +31,12 @@ The tooltips in the settings explain each tweak.
 - The tweaks only cover vanilla and DLC content, not items or buildings from other mods.
 - The increased facility range leaves the Anomaly containment buildings (inhibitors,
   harvesters) alone.
-- Don't turn on the same tweak here and in FrozenSnowFox Tweaks.
+- Don't turn on the same tweak here and in FrozenSnowFox Tweaks, and don't use endless
+  recreation together with Endless Recreation.
 
 ## How it works
 
-There are two kinds of tweaks:
+There are three kinds of tweaks:
 
 - **XML patches** in `Patches/` change defs while the game loads. Each is wrapped in
   `KeitetsuTweaks.PatchOperationTweak` (`Source/PatchOperationTweak.cs`), which applies its
@@ -42,12 +44,16 @@ There are two kinds of tweaks:
   setting values. These settings are marked `[RequiresRestart]`.
 - **Live def changes** (`Source/Tweaks/RoomStatThresholds.cs`, `TableSearchRadius.cs`) keep the
   vanilla values and reapply the setting at startup and whenever the settings are saved.
+- **Harmony patches** (`Source/Tweaks/EndlessRecreation.cs`) change game code. All patches are
+  applied at startup by `Harmony.PatchAll` and check their setting on every call, so they take
+  effect immediately.
 
 ## Adding a tweak
 
 1. Add a public field with a vanilla default to `Source/KeitetsuTweaksSettings.cs`; mark it
    `[RequiresRestart]` if an XML patch reads it. Saving and resetting work by reflection.
-2. Add the patch: an operation in `Patches/`, or a class under `Source/Tweaks/`.
+2. Add the patch: an operation in `Patches/`, or a class under `Source/Tweaks/` (a live def
+   change or a Harmony patch).
 3. Add its control to `Source/SettingsWindow.cs`.
 4. Add `KeitetsuTweaks_<field>` and `KeitetsuTweaks_<field>_Desc` to `Languages/English/` and
    `Languages/German (Deutsch)/`.
@@ -88,5 +94,7 @@ Translations into other languages are welcome too: add `Languages/<Language>/` a
 
 Many tweaks are inspired by
 [FrozenSnowFox Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492) by
-FrozenSnowFox; the patches here are written from scratch.
+FrozenSnowFox, endless recreation by
+[Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) by
+seobongzu; the patches here are written from scratch.
 Licensed under the MIT License, see [LICENSE](LICENSE).

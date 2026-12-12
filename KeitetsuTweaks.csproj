@@ -24,5 +24,7 @@
     <!-- Reference assemblies only, so the project builds outside the RimWorld install. -->
     <ItemGroup>
         <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.*" ExcludeAssets="runtime" />
+        <!-- Harmony comes from the Harmony mod (brrainz.harmony) at runtime. -->
+        <PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-*" ExcludeAssets="runtime" />
     </ItemGroup>
 </Project>

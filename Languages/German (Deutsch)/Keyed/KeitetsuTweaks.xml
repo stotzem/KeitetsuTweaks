@@ -63,6 +63,8 @@
     <!-- Colonists -->
     <KeitetsuTweaks_noDebuffForBanishing>Kein Stimmungsmalus fürs Verbannen</KeitetsuTweaks_noDebuffForBanishing>
     <KeitetsuTweaks_noDebuffForBanishing_Desc>Kolonisten, Gefangene oder gebundene Tiere zu verbannen und Leute abzuweisen, die sich anschließen wollen, drückt nicht mehr dauerhaft auf die Stimmung.</KeitetsuTweaks_noDebuffForBanishing_Desc>
+    <KeitetsuTweaks_endlessRecreation>Endlose Entspannung</KeitetsuTweaks_endlessRecreation>
+    <KeitetsuTweaks_endlessRecreation_Desc>Untätige Kolonisten entspannen sich, statt herumzulaufen. Die Entspannung steigt nur bis etwa 88 % und wird nie voll, sodass Kolonisten in ihrer Freizeit weiter nach Entspannung suchen.</KeitetsuTweaks_endlessRecreation_Desc>
     <KeitetsuTweaks_allRolesAreCapable>Alle Rollen sind arbeitsfähig</KeitetsuTweaks_allRolesAreCapable>
     <KeitetsuTweaks_allRolesAreCapable_Desc>Rollen einer Ideologie hindern ihre Träger nicht mehr an anderen Arbeiten, und Fernkampf- und Nahkampfspezialisten dürfen jede Waffe benutzen.</KeitetsuTweaks_allRolesAreCapable_Desc>
     <KeitetsuTweaks_artistsAreProductionSpecialists>Künstler als Produktionsspezialisten</KeitetsuTweaks_artistsAreProductionSpecialists>

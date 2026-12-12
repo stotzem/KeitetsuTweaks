@@ -59,6 +59,7 @@ namespace KeitetsuTweaks
 
             Section(l, "Colonists");
             Check(l, nameof(s.noDebuffForBanishing), ref s.noDebuffForBanishing);
+            Check(l, nameof(s.endlessRecreation), ref s.endlessRecreation);
 
             Section(l, "Apparel");
             Check(l, nameof(s.renderHairOverClothing), ref s.renderHairOverClothing);

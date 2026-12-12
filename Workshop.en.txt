@@ -34,6 +34,8 @@ Rain washes away all filth, old filth vanishes after about two weeks
 [h3]Colonists[/h3]
 [list]
 [*][b]No mood penalty for banishing[/b]
+[*][b]Endless recreation[/b]
+Idle colonists enjoy recreation instead of wandering around
 [/list]
 [h3]Apparel[/h3]
 [list]
@@ -93,8 +95,10 @@ Together with [i]Filth vanishes with rain and time[/i]
 [h2]Compatibility[/h2]
 [list]
 [*]RimWorld 1.7
+[*]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
 [*]Can be added to or removed from an existing save
 [*]Many tweaks are inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] by FrozenSnowFox. Don't turn on the same tweak in both mods.
+[*]Endless recreation is inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] by seobongzu. Don't use both at the same time.
 [/list]
 
 [h2]Translations[/h2]

@@ -1,3 +1,4 @@
+using HarmonyLib;
 using KeitetsuTweaks.Tweaks;
 using UnityEngine;
 using Verse;
@@ -5,7 +6,7 @@ using Verse;
 namespace KeitetsuTweaks
 {
     /// <summary>
-    /// Entry point: loads the settings and hosts the settings page.
+    /// Entry point: loads the settings, applies the Harmony patches and hosts the settings page.
     /// The constructor runs before the game applies XML patches, so <see cref="PatchOperationTweak"/>
     /// can read the settings while the defs load.
     /// </summary>
@@ -20,6 +21,8 @@ namespace KeitetsuTweaks
         {
             Settings = GetSettings<KeitetsuTweaksSettings>();
             startupSignature = Settings.RestartSignature();
+            // The patches check their setting on every call, so they are always applied.
+            new Harmony(content.PackageId).PatchAll(typeof(KeitetsuTweaksMod).Assembly);
         }
 
         public override string SettingsCategory() => "KeitetsuTweaks_SettingsCategory".Translate();

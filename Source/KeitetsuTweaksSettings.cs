@@ -48,6 +48,7 @@ namespace KeitetsuTweaks
 
         // Colonists
         [RequiresRestart] public bool noDebuffForBanishing;
+        public bool endlessRecreation;
         [RequiresRestart] public bool allRolesAreCapable;
         [RequiresRestart] public bool artistsAreProductionSpecialists;
 

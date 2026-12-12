@@ -34,6 +34,8 @@ Regen wäscht jeden Schmutz weg, alter Schmutz verschwindet nach etwa zwei Woche
 [h3]Kolonisten[/h3]
 [list]
 [*][b]Kein Stimmungsmalus fürs Verbannen[/b]
+[*][b]Endlose Entspannung[/b]
+Untätige Kolonisten entspannen sich, statt herumzulaufen
 [/list]
 [h3]Kleidung[/h3]
 [list]
@@ -93,8 +95,10 @@ Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
 [h2]Kompatibilität[/h2]
 [list]
 [*]RimWorld 1.7
+[*]Benötigt [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
 [*]Kann in bestehenden Spielständen hinzugefügt oder entfernt werden
 [*]Viele Tweaks sind von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] von FrozenSnowFox inspiriert. Schalte denselben Tweak nicht in beiden Mods ein.
+[*]Endlose Entspannung ist von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] von seobongzu inspiriert. Nutze nicht beide gleichzeitig.
 [/list]
 
 [h2]Übersetzungen[/h2]

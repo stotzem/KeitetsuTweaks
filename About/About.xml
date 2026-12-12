@@ -7,5 +7,15 @@
     <supportedVersions>
         <li>1.7</li>
     </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+    </loadAfter>
     <description>Small gameplay tweaks from many different mods, bundled into one mod: stackable chunks, a larger facility range, filth that rain washes away, replantable anima trees and more. Every tweak is off by default and can be switched on or adjusted in the mod settings.</description>
 </ModMetaData>
