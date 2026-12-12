@@ -4,22 +4,32 @@ Jeder Tweak ist anfangs aus und lässt sich in den Mod-Einstellungen einschalten
 [h2]Tweaks[/h2]
 [h3]Gegenstände und Nahrung[/h3]
 [list]
-[*][b]Stapelbare Brocken[/b] – Felsbrocken und Stahlschrott lassen sich stapeln (Stapelgröße einstellbar)
-[*][b]Insektengelee ist keine Mahlzeit[/b] – Kolonisten essen zuerst gekochte Mahlzeiten
-[*][b]Weniger begehrte Vorratsnahrung[/b] – Überlebensrationen und Pemmikan bleiben für Karawanen auf Lager
-[*][b]Suchradius für Tische[/b] – Kolonisten gehen weiter, um einen Tisch zu finden (einstellbar)
+[*][b]Stapelbare Brocken[/b]
+Felsbrocken und Stahlschrott lassen sich stapeln (Stapelgröße einstellbar)
+[*][b]Insektengelee ist keine Mahlzeit[/b]
+Kolonisten essen zuerst gekochte Mahlzeiten
+[*][b]Weniger begehrte Vorratsnahrung[/b]
+Überlebensrationen und Pemmikan bleiben für Karawanen auf Lager
+[*][b]Suchradius für Tische[/b]
+Kolonisten gehen weiter, um einen Tisch zu finden (einstellbar)
 [/list]
 [h3]Gebäude[/h3]
 [list]
-[*][b]Keine Standard-Lagereinstellungen[/b] – neue Regale erlauben anfangs nichts
-[*][b]Geschütztürme immer nachladen[/b] – Geschütztürme werden nachgeladen, sobald sie etwas Munition verbraucht haben
-[*][b]Größere Reichweite für angeschlossene Bauwerke[/b] – Werkzeugschränke, Vitalmonitore, Genbanken und Co. verbinden sich über eine größere Entfernung und durch Wände (einstellbar)
-[*][b]Sterile Fliesen sind nicht hässlich[/b] – Attraktivität 0 statt -1
+[*][b]Keine Standard-Lagereinstellungen[/b]
+Neue Regale erlauben anfangs nichts
+[*][b]Geschütztürme immer nachladen[/b]
+Geschütztürme werden nachgeladen, sobald sie etwas Munition verbraucht haben
+[*][b]Größere Reichweite für angeschlossene Bauwerke[/b]
+Werkzeugschränke, Vitalmonitore, Genbanken usw. verbinden sich über eine größere Entfernung und durch Wände (einstellbar)
+[*][b]Sterile Fliesen sind nicht hässlich[/b]
+Attraktivität 0 statt -1
 [/list]
 [h3]Räume und Schmutz[/h3]
 [list]
-[*][b]Schwellen für Raumwerte[/b] – Räume werden früher „imposant“, „reich“ oder „geräumig“ (einstellbar)
-[*][b]Schmutz verschwindet mit Regen und Zeit[/b] – Regen wäscht jeden Schmutz weg, alter Schmutz verschwindet nach etwa zwei Wochen
+[*][b]Schwellen für Raumwerte[/b]
+Räume werden früher [i]imposant[/i], [i]reich[/i] oder [i]geräumig[/i] (einstellbar)
+[*][b]Schmutz verschwindet mit Regen und Zeit[/b]
+Regen wäscht jeden Schmutz weg, alter Schmutz verschwindet nach etwa zwei Wochen
 [/list]
 [h3]Kolonisten[/h3]
 [list]
@@ -27,43 +37,53 @@ Jeder Tweak ist anfangs aus und lässt sich in den Mod-Einstellungen einschalten
 [/list]
 [h3]Kleidung[/h3]
 [list]
-[*][b]Haare über der Kleidung zeichnen[/b] – lange Haare bleiben von hinten über Staubmantel und Parka sichtbar
+[*][b]Haare über der Kleidung zeichnen[/b]
+Lange Haare bleiben von hinten über Staubmantel und Parka sichtbar
 [*][b]Masken mit Hüten tragen[/b]
 [/list]
 [h3]Pflanzen und Bäume[/h3]
 [list]
-[*][b]Ordentliche Felder[/b] – Reis- und Heugrasfelder sehen aufgeräumt aus
+[*][b]Ordentliche Felder[/b]
+Reis- und Heugrasfelder sehen aufgeräumt aus
 [/list]
 [h3]Erzähler und Quests[/h3]
 [list]
-[*][b]Mehr Händler und Besucher bei Randy[/b] – Randy schickt regelmäßig Karawanen, Besucher und Orbitalhändler
-[*][b]Abwechslungsreichere Questbelohnungen[/b] – Teufelsgarn, Hypergewebe, Syngarn, Jade, Leder, Wolle und Obsidian neben Gold, Plastahl und Uran
+[*][b]Mehr Händler und Besucher bei Randy[/b]
+Randy schickt häufiger Karawanen, Besucher und Orbitalhändler
+[*][b]Abwechslungsreichere Questbelohnungen[/b]
+Teufelsgarn, Hypergewebe, Syngarn, Jade, Leder, Wolle und Obsidian neben Gold, Plastahl und Uran
 [/list]
 [h3]Royalty[/h3]
 [list]
 [*][b]Gunlinks verbessern die Mörsergenauigkeit[/b]
 [*][b]Animagras stirbt nie[/b]
-[*][b]Meditation ignoriert Gebäude in der Nähe[/b] – Animabaum, Naturschreine und Animussteine
+[*][b]Meditation ignoriert Gebäude in der Nähe[/b]
+Animabaum, Naturschreine und Animussteine
 [*][b]Umpflanzbare Animabäume[/b]
 [/list]
 [h3]Ideology[/h3]
 [list]
-[*][b]Alle Rollen sind arbeitsfähig[/b] – Rollen verbieten keine Arbeiten mehr, Spezialisten dürfen jede Waffe benutzen
-[*][b]Künstler als Produktionsspezialisten[/b] – auch die Kunst-Fertigkeit qualifiziert für die Rolle
+[*][b]Alle Rollen sind arbeitsfähig[/b]
+Rollen verbieten keine Arbeiten mehr, Spezialisten dürfen jede Waffe benutzen
+[*][b]Künstler als Produktionsspezialisten[/b]
+Auch die Kunst-Fertigkeit qualifiziert für die Rolle
 [*][b]Gauralanbäume ignorieren Gebäude in der Nähe[/b]
 [*][b]Umpflanzbare Gauralanbäume[/b]
 [/list]
 [h3]Biotech[/h3]
 [list]
-[*][b]Größere Genbanken[/b] – mehr Genpakete pro Genbank (einstellbar)
+[*][b]Größere Genbanken[/b]
+Mehr Genpakete pro Genbank (einstellbar)
 [*][b]Poluxbäume ignorieren Gebäude in der Nähe[/b]
 [*][b]Umpflanzbare Poluxbäume[/b]
 [/list]
 [h3]Anomaly[/h3]
 [list]
-[*][b]Bewegliche Anomalien[/b] – der Monolith der Leere und die verzerrten Obelisken lassen sich demontieren, versetzen und auf einem Gravschiff mitnehmen
+[*][b]Bewegliche Anomalien[/b]
+Der Monolith der Leere und die verzerrten Obelisken lassen sich demontieren, versetzen und auf einem Gravschiff mitnehmen
 [*][b]Umpflanzbare Heroldbäume[/b]
-[*][b]Regen wäscht graues Fleisch und Wiedergänger-Schmutz weg[/b] – zusammen mit „Schmutz verschwindet mit Regen und Zeit“
+[*][b]Regen wäscht graues Fleisch und Wiedergänger-Schmutz weg[/b]
+Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
 [/list]
 [h3]Odyssey[/h3]
 [list]
@@ -82,11 +102,12 @@ Jeder Tweak ist anfangs aus und lässt sich in den Mod-Einstellungen einschalten
 [*]Englisch
 [*]Deutsch (von mir)
 [/list]
-Übersetzungen in weitere Sprachen sind willkommen – eröffne einfach einen Pull Request auf Codeberg!
+Übersetzungen in weitere Sprachen sind willkommen.
+Eröffne einfach einen Pull Request auf Codeberg!
 
 [h2]Mitmachen[/h2]
 Fehlerberichte, Ideen und Pull Requests sind auf [url=https://codeberg.org/stotzem/KeitetsuTweaks]Codeberg[/url] willkommen, oder schreib unten einen Kommentar.
 
-Lizenz: MIT – du darfst die Mod frei verwenden, verändern und weitergeben, solange du die Urheber nennst
+Lizenz: MIT. Du darfst die Mod frei verwenden, verändern und weitergeben, solange du die Urheber nennst.
 
 [url=https://codeberg.org/stotzem/KeitetsuTweaks]Codeberg-Repository / Quellcode[/url]

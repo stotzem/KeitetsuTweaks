@@ -7,10 +7,5 @@
     <supportedVersions>
         <li>1.7</li>
     </supportedVersions>
-    <description>Small gameplay tweaks from many different mods, bundled into one personal mod. Every tweak is off by default and can be switched on or adjusted in the mod settings.
-
-Many tweaks are inspired by FrozenSnowFox Tweaks by FrozenSnowFox.
-
-License: MIT - feel free to use, modify, and share with credit
-Source: https://codeberg.org/stotzem/KeitetsuTweaks</description>
+    <description>Small gameplay tweaks from many different mods, bundled into one mod: stackable chunks, a larger facility range, filth that rain washes away, replantable anima trees and more. Every tweak is off by default and can be switched on or adjusted in the mod settings.</description>
 </ModMetaData>

@@ -1,18 +1,18 @@
 # Keitetsu's Tweaks
 
 A RimWorld 1.7 mod that bundles small gameplay tweaks from many different mods into one
-personal mod. Every tweak is off by default and is switched on
-or adjusted under **Options → Mod settings → Keitetsu's Tweaks**. Options marked with * take
+personal mod. Every tweak is off by default and is switched on or adjusted under
+**Options → Mod settings → Keitetsu's Tweaks**. Options marked with * take
 effect after a restart, the others immediately. DLC sections only show up when the DLC is active.
 
 | Section | Tweaks |
 |---|---|
 | Items and food | stackable chunks, insect jelly isn't a meal, less desirable survival meals and pemmican, table search radius |
-| Buildings | no default storage settings, always refuel turrets, larger facility range, sterile tiles aren't ugly |
+| Buildings | no default storage settings, always refuel turrets, increased facility range, sterile tiles aren't ugly |
 | Rooms and filth | room stat and space thresholds, filth vanishes with rain and time |
 | Colonists | no mood penalty for banishing |
 | Apparel | hair over clothing, masks with hats |
-| Plants and trees | tidy crops |
+| Plants and trees | tidy crop textures |
 | Storyteller and quests | more traders and visitors with Randy, more varied quest rewards |
 | Royalty | gunlinks give mortar accuracy, anima grass never dies, meditation ignores nearby buildings, replantable anima trees |
 | Ideology | all roles are capable, artists are production specialists, Gauranlen trees ignore nearby buildings, replantable Gauranlen trees |
@@ -22,6 +22,7 @@ effect after a restart, the others immediately. DLC sections only show up when t
 
 The tooltips in the settings explain each tweak.
 
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854556883) ·
 [Source on Codeberg](https://codeberg.org/stotzem/KeitetsuTweaks)
 
 ## Known limitations
