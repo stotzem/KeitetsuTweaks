@@ -1,7 +1,9 @@
 using System;
+using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using System.Reflection;
+using RimWorld;
 using Verse;
 
 namespace KeitetsuTweaks
@@ -29,6 +31,9 @@ namespace KeitetsuTweaks
         [RequiresRestart] public bool lessDesirableLongTermFood;
         public bool tableSearchRadius;
         public int tableSearchRadiusValue = 75;
+        [RequiresRestart] public bool hayDoesntNeedCooling;
+        [RequiresRestart] public bool prettyPreciousMetals;
+        [RequiresRestart] public bool strongerSteel;
 
         // Buildings
         [RequiresRestart] public bool noDefaultStorageSettings;
@@ -39,6 +44,30 @@ namespace KeitetsuTweaks
         [RequiresRestart] public bool largerGeneBanks;
         [RequiresRestart] public int geneBankCapacity = 8;
         [RequiresRestart] public bool movableAnomalies;
+        public bool fullDeconstructReturn;
+        public bool noBreakdowns;
+        [RequiresRestart] public bool minifiableCryptosleepCaskets;
+        [RequiresRestart] public bool lagFreeLamps;
+        [RequiresRestart] public bool ancientDeconstruction;
+        [RequiresRestart] public bool ancientDeconstructionMaterials;
+        [RequiresRestart] public bool unlockedIdeologyBuildings;
+        [RequiresRestart] public bool cheapGravAnchors;
+
+        // Research
+        public bool techTraversal;
+        public bool techTraversalAlwaysLowest;
+        public int techTraversalLowestLevel = (int)TechLevel.Neolithic;
+        public int techTraversalHighestLevel = (int)TechLevel.Archotech;
+        public float techTraversalPercentNeeded = 0.8f;
+        public float techTraversalCostIncrease = 0.5f;
+        public float techTraversalCostDecrease;
+        public bool techTraversalShowCounter;
+        public bool techTraversalHideUnreachable;
+        public bool techTraversalHideHigherTech;
+        public bool techTraversalIgnoreTechprints;
+        public bool techTraversalOnlyOfficial;
+        /// <summary>Package IDs of mods whose research is not counted, separated by commas.</summary>
+        public string techTraversalExcludedMods = "";
 
         // Rooms and filth
         public float roomStatThresholds = 1f;
@@ -51,11 +80,24 @@ namespace KeitetsuTweaks
         public bool endlessRecreation;
         [RequiresRestart] public bool allRolesAreCapable;
         [RequiresRestart] public bool artistsAreProductionSpecialists;
+        [RequiresRestart] public bool dontPackFood;
+        public bool dontGenerateRelations;
+        [RequiresRestart] public bool insultingSpreeNerf;
+        public bool lowerPrisonerExpectations;
+        [RequiresRestart] public bool skilledStonecutting;
+        [RequiresRestart] public bool noBackstoryLimits;
+        [RequiresRestart] public bool waitThisIsBetter;
+        public bool noMemeLimit;
+        public bool properSuppression;
+        public float suppressionThreshold = 0.5f;
+        public bool youLookFine;
 
         // Apparel
         [RequiresRestart] public bool renderHairOverClothing;
         [RequiresRestart] public bool wearMasksWithHats;
         [RequiresRestart] public bool gunlinksGiveMortarAccuracy;
+        [RequiresRestart] public bool disableDesiredApparel;
+        [RequiresRestart] public bool slaveStrapsForNudists;
 
         // Plants and trees
         [RequiresRestart] public bool tidyCropTextures;
@@ -72,6 +114,20 @@ namespace KeitetsuTweaks
         // Storyteller and quests
         [RequiresRestart] public bool randyFixes;
         [RequiresRestart] public bool betterQuestRewards;
+        [RequiresRestart] public bool incidentPawnStats;
+        public bool infestationBlockingFloors;
+        public bool orbitalTraderAlert;
+        public bool traderPawnAlert;
+        public bool dynamicPopulation;
+        public int populationCriticallyLow;
+        public int populationLow = 1;
+        public int populationTypical = 4;
+        public int populationHigh = 7;
+        public int populationCriticallyHigh = 11;
+        public int populationMaximum = 20;
+        public bool raidStrategies;
+        /// <summary>DefNames of the raid strategies that are switched off, separated by commas.</summary>
+        public string disabledRaidStrategies = "";
 
         private static readonly FieldInfo[] Fields = typeof(KeitetsuTweaksSettings)
             .GetFields(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly);
@@ -97,6 +153,10 @@ namespace KeitetsuTweaks
                         Scribe_Values.Look(ref f, field.Name, (float)field.GetValue(Defaults));
                         field.SetValue(this, f);
                         break;
+                    case string text:
+                        Scribe_Values.Look(ref text, field.Name, (string)field.GetValue(Defaults));
+                        field.SetValue(this, text ?? "");
+                        break;
                 }
             }
         }
@@ -115,6 +175,13 @@ namespace KeitetsuTweaks
 
         public static bool RequiresRestart(string name) =>
             Field(name)?.GetCustomAttribute<RequiresRestartAttribute>() != null;
+
+        /// <summary>The entries of a comma-separated list setting.</summary>
+        public static HashSet<string> ParseList(string value) =>
+            new HashSet<string>((value ?? "").Split(new[] { ',' }, StringSplitOptions.RemoveEmptyEntries));
+
+        /// <summary>A comma-separated list setting holding <paramref name="entries"/>.</summary>
+        public static string FormatList(IEnumerable<string> entries) => string.Join(",", entries.OrderBy(e => e));
 
         /// <summary>A setting's value formatted for XML (invariant culture).</summary>
         public string Format(string name) =>

@@ -12,6 +12,11 @@ Kolonisten essen zuerst gekochte Mahlzeiten
 Überlebensrationen und Pemmikan bleiben für Karawanen auf Lager
 [*][b]Suchradius für Tische[/b]
 Kolonisten gehen weiter, um einen Tisch zu finden (einstellbar)
+[*][b]Heu muss nicht gekühlt werden[/b]
+[*][b]Schöne Edelmetalle[/b]
+Herumliegendes Gold und Silber ist schön statt hässlich
+[*][b]Stärkerer Stahl[/b]
+Doppelte Trefferpunkte für Dinge aus Stahl
 [/list]
 [h3]Gebäude[/h3]
 [list]
@@ -23,6 +28,14 @@ Geschütztürme werden nachgeladen, sobald sie etwas Munition verbraucht haben
 Werkzeugschränke, Vitalmonitore, Genbanken usw. verbinden sich über eine größere Entfernung und durch Wände (einstellbar)
 [*][b]Sterile Fliesen sind nicht hässlich[/b]
 Attraktivität 0 statt -1
+[*][b]Voller Ertrag beim Abreißen[/b]
+Abreißen gibt alle Baukosten zurück statt der Hälfte
+[*][b]Keine Defekte[/b]
+[*][b]Bewegliche Kryptoschlafkapseln[/b]
+[*][b]Fackeln brennen ewig[/b]
+Fackeln, Wandfackeln und Dunkelfackeln brauchen kein Holz
+[*][b]Abreißbare antike Ruinen[/b]
+Wracks und Ruinen geben Stahlschrott oder Stahl und Bauteile zurück
 [/list]
 [h3]Räume und Schmutz[/h3]
 [list]
@@ -31,11 +44,24 @@ Räume werden früher [i]imposant[/i], [i]reich[/i] oder [i]geräumig[/i] (einst
 [*][b]Schmutz verschwindet mit Regen und Zeit[/b]
 Regen wäscht jeden Schmutz weg, alter Schmutz verschwindet nach etwa zwei Wochen
 [/list]
+[h3]Forschung[/h3]
+[list]
+[*][b]Technologischer Aufstieg[/b]
+Deine Technologiestufe wächst mit deiner Forschung, mit einstellbaren Forschungskosten, ausgeblendeter Forschung und einem Zähler im Forschungsfenster
+[/list]
 [h3]Kolonisten[/h3]
 [list]
 [*][b]Kein Stimmungsmalus fürs Verbannen[/b]
 [*][b]Endlose Entspannung[/b]
 Untätige Kolonisten entspannen sich, statt herumzulaufen
+[*][b]Keine zufällige Verwandtschaft[/b]
+Neue Personen bekommen keine zufälligen Verwandten
+[*][b]Kein Essen einpacken[/b]
+[*][b]Mildere Beleidigungstouren[/b]
+Schwerer statt leichter Zusammenbruch, seltener und kürzer
+[*][b]Niedrigere Erwartungen von Gefangenen[/b]
+[*][b]Geschickte Steinbearbeitung[/b]
+Steinschneiden trainiert Handwerk, geschickte Handwerker schneiden schneller
 [/list]
 [h3]Kleidung[/h3]
 [list]
@@ -54,6 +80,15 @@ Reis- und Heugrasfelder sehen aufgeräumt aus
 Randy schickt häufiger Karawanen, Besucher und Orbitalhändler
 [*][b]Abwechslungsreichere Questbelohnungen[/b]
 Teufelsgarn, Hypergewebe, Syngarn, Jade, Leder, Wolle und Obsidian neben Gold, Plastahl und Uran
+[*][b]Angebotene Personen zeigen[/b]
+Quests, die eine Person anbieten, zeigen deren Details
+[*][b]Böden gegen Insektenplagen[/b]
+Keine Insektenplagen auf Böden aus Stein oder Metall
+[*][b]Hinweis auf Orbitalhändler[/b] und [b]Hinweis auf Händler[/b]
+[*][b]Koloniegröße[/b]
+Lege fest, welche Koloniegröße der Erzähler anstrebt
+[*][b]Überfallstrategien[/b]
+Schalte Belagerungen, Pioniere, Durchbrecher und andere Strategien ab
 [/list]
 [h3]Royalty[/h3]
 [list]
@@ -62,6 +97,9 @@ Teufelsgarn, Hypergewebe, Syngarn, Jade, Leder, Wolle und Obsidian neben Gold, P
 [*][b]Meditation ignoriert Gebäude in der Nähe[/b]
 Animabaum, Naturschreine und Animussteine
 [*][b]Umpflanzbare Animabäume[/b]
+[*][b]Keine Hintergrund-Grenzen beim Meditieren[/b]
+Alle können natürlichen und künstlerischen Meditationsfokus nutzen
+[*][b]Höhere königliche Kleidung reicht für niedrigere Titel[/b]
 [/list]
 [h3]Ideology[/h3]
 [list]
@@ -71,6 +109,15 @@ Rollen verbieten keine Arbeiten mehr, Spezialisten dürfen jede Waffe benutzen
 Auch die Kunst-Fertigkeit qualifiziert für die Rolle
 [*][b]Gauralanbäume ignorieren Gebäude in der Nähe[/b]
 [*][b]Umpflanzbare Gauralanbäume[/b]
+[*][b]Freigeschaltete Gebäude der Ideologie[/b]
+Altäre, Plattenbetten, Schlafbeschleuniger, Böden der Ideologie usw. ohne die Glaubensgrundlage
+[*][b]Keine gewünschte Kleidung[/b]
+[*][b]Sklavenkörpergurte für Nudisten[/b]
+[*][b]Keine Grenze für Glaubensgrundlagen[/b]
+[*][b]Du siehst gut aus![/b]
+Kolonisten gehen nicht mehr von selbst zur Styling-Station
+[*][b]Wirksame Unterdrückung[/b]
+Unterdrückte Sklaven rebellieren nicht (Schwelle einstellbar)
 [/list]
 [h3]Biotech[/h3]
 [list]
@@ -90,6 +137,8 @@ Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
 [h3]Odyssey[/h3]
 [list]
 [*][b]Umpflanzbare Archebäume[/b]
+[*][b]Günstige Gravanker[/b]
+100 Stahl
 [/list]
 
 [h2]Kompatibilität[/h2]
@@ -98,6 +147,7 @@ Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
 [*]Benötigt [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
 [*]Kann in bestehenden Spielständen hinzugefügt oder entfernt werden
 [*]Viele Tweaks sind von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] von FrozenSnowFox inspiriert. Schalte denselben Tweak nicht in beiden Mods ein.
+[*]Viele Tweaks sind außerdem von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] von Neronix17 inspiriert. Schalte denselben Tweak nicht in beiden Mods ein.
 [*]Endlose Entspannung ist von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] von seobongzu inspiriert. Nutze nicht beide gleichzeitig.
 [/list]
 

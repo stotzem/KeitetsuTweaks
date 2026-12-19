@@ -6,38 +6,40 @@
     <KeitetsuTweaks_RestartNeeded>Restart the game to apply your changes.</KeitetsuTweaks_RestartNeeded>
 
     <KeitetsuTweaks_Group_Colony>Colony</KeitetsuTweaks_Group_Colony>
-    <KeitetsuTweaks_Group_Colony_Desc>Tweaks for your base: items, food, buildings and rooms.</KeitetsuTweaks_Group_Colony_Desc>
+    <KeitetsuTweaks_Group_Colony_Desc>Tweaks for your base: items, food, buildings, rooms and research.</KeitetsuTweaks_Group_Colony_Desc>
     <KeitetsuTweaks_Group_People>People</KeitetsuTweaks_Group_People>
-    <KeitetsuTweaks_Group_People_Desc>Tweaks for your colonists: their mood, needs and apparel.</KeitetsuTweaks_Group_People_Desc>
+    <KeitetsuTweaks_Group_People_Desc>Tweaks for your colonists and prisoners: their mood, needs, work and apparel.</KeitetsuTweaks_Group_People_Desc>
     <KeitetsuTweaks_Group_World>World</KeitetsuTweaks_Group_World>
-    <KeitetsuTweaks_Group_World_Desc>Tweaks for plants, the storyteller and quests.</KeitetsuTweaks_Group_World_Desc>
+    <KeitetsuTweaks_Group_World_Desc>Tweaks for plants, the storyteller, raids, traders and quests.</KeitetsuTweaks_Group_World_Desc>
     <KeitetsuTweaks_Group_DLCs>DLCs</KeitetsuTweaks_Group_DLCs>
     <KeitetsuTweaks_Group_DLCs_Desc>Tweaks for the DLCs. Only active DLCs are shown.</KeitetsuTweaks_Group_DLCs_Desc>
 
     <KeitetsuTweaks_Section_ItemsAndFood>Items and food</KeitetsuTweaks_Section_ItemsAndFood>
-    <KeitetsuTweaks_Section_ItemsAndFood_Desc>Stacking chunks, which food counts as a meal, and where colonists look for a table.</KeitetsuTweaks_Section_ItemsAndFood_Desc>
+    <KeitetsuTweaks_Section_ItemsAndFood_Desc>Stacking chunks, which food counts as a meal, where colonists look for a table, and a few resources.</KeitetsuTweaks_Section_ItemsAndFood_Desc>
     <KeitetsuTweaks_Section_Buildings>Buildings</KeitetsuTweaks_Section_Buildings>
-    <KeitetsuTweaks_Section_Buildings_Desc>Storage settings, turret refueling, facility range and floor beauty.</KeitetsuTweaks_Section_Buildings_Desc>
+    <KeitetsuTweaks_Section_Buildings_Desc>Storage settings, turret refueling, facility range, floor beauty, deconstruction, breakdowns and torches.</KeitetsuTweaks_Section_Buildings_Desc>
     <KeitetsuTweaks_Section_RoomsAndFilth>Rooms and filth</KeitetsuTweaks_Section_RoomsAndFilth>
     <KeitetsuTweaks_Section_RoomsAndFilth_Desc>How impressive and spacious rooms have to be, and filth that cleans itself up.</KeitetsuTweaks_Section_RoomsAndFilth_Desc>
+    <KeitetsuTweaks_Section_Research>Research</KeitetsuTweaks_Section_Research>
+    <KeitetsuTweaks_Section_Research_Desc>A tech level that grows with your research.</KeitetsuTweaks_Section_Research_Desc>
     <KeitetsuTweaks_Section_Colonists>Colonists</KeitetsuTweaks_Section_Colonists>
-    <KeitetsuTweaks_Section_Colonists_Desc>Mood penalties and needs.</KeitetsuTweaks_Section_Colonists_Desc>
+    <KeitetsuTweaks_Section_Colonists_Desc>Mood penalties, needs, relations, mental breaks, prisoners and stonecutting.</KeitetsuTweaks_Section_Colonists_Desc>
     <KeitetsuTweaks_Section_Apparel>Apparel</KeitetsuTweaks_Section_Apparel>
     <KeitetsuTweaks_Section_Apparel_Desc>Which hair and headgear show up, and what can be worn together.</KeitetsuTweaks_Section_Apparel_Desc>
     <KeitetsuTweaks_Section_PlantsAndTrees>Plants and trees</KeitetsuTweaks_Section_PlantsAndTrees>
     <KeitetsuTweaks_Section_PlantsAndTrees_Desc>How crop fields look.</KeitetsuTweaks_Section_PlantsAndTrees_Desc>
     <KeitetsuTweaks_Section_StorytellerAndQuests>Storyteller and quests</KeitetsuTweaks_Section_StorytellerAndQuests>
-    <KeitetsuTweaks_Section_StorytellerAndQuests_Desc>Randy's friendly events and the rewards quests offer.</KeitetsuTweaks_Section_StorytellerAndQuests_Desc>
+    <KeitetsuTweaks_Section_StorytellerAndQuests_Desc>Randy's friendly events, quest rewards, infestations, trader alerts, colony size and raid strategies.</KeitetsuTweaks_Section_StorytellerAndQuests_Desc>
     <KeitetsuTweaks_Section_Royalty>Royalty</KeitetsuTweaks_Section_Royalty>
-    <KeitetsuTweaks_Section_Royalty_Desc>Gunlinks, anima grass, meditation and anima trees.</KeitetsuTweaks_Section_Royalty_Desc>
+    <KeitetsuTweaks_Section_Royalty_Desc>Gunlinks, anima grass, meditation, anima trees and royal apparel.</KeitetsuTweaks_Section_Royalty_Desc>
     <KeitetsuTweaks_Section_Ideology>Ideology</KeitetsuTweaks_Section_Ideology>
-    <KeitetsuTweaks_Section_Ideology_Desc>Roles, specialists and Gauranlen trees.</KeitetsuTweaks_Section_Ideology_Desc>
+    <KeitetsuTweaks_Section_Ideology_Desc>Roles, specialists, Gauranlen trees, ideoligion buildings and apparel, memes, styling and slaves.</KeitetsuTweaks_Section_Ideology_Desc>
     <KeitetsuTweaks_Section_Biotech>Biotech</KeitetsuTweaks_Section_Biotech>
     <KeitetsuTweaks_Section_Biotech_Desc>Gene banks and polux trees.</KeitetsuTweaks_Section_Biotech_Desc>
     <KeitetsuTweaks_Section_Anomaly>Anomaly</KeitetsuTweaks_Section_Anomaly>
     <KeitetsuTweaks_Section_Anomaly_Desc>The monolith and obelisks, harbinger trees and anomaly filth.</KeitetsuTweaks_Section_Anomaly_Desc>
     <KeitetsuTweaks_Section_Odyssey>Odyssey</KeitetsuTweaks_Section_Odyssey>
-    <KeitetsuTweaks_Section_Odyssey_Desc>Archean trees.</KeitetsuTweaks_Section_Odyssey_Desc>
+    <KeitetsuTweaks_Section_Odyssey_Desc>Archean trees and grav anchors.</KeitetsuTweaks_Section_Odyssey_Desc>
 
     <!-- Items and food -->
     <KeitetsuTweaks_stackableChunks>Stackable chunks</KeitetsuTweaks_stackableChunks>
@@ -52,6 +54,12 @@
     <KeitetsuTweaks_tableSearchRadius_Desc>Colonists walk further to find a table for their meal.</KeitetsuTweaks_tableSearchRadius_Desc>
     <KeitetsuTweaks_tableSearchRadiusValue>Search radius: {0} cells</KeitetsuTweaks_tableSearchRadiusValue>
     <KeitetsuTweaks_tableSearchRadiusValue_Desc>How far colonists look for a table. Vanilla is 32 cells for most food.</KeitetsuTweaks_tableSearchRadiusValue_Desc>
+    <KeitetsuTweaks_hayDoesntNeedCooling>Hay doesn't need cooling</KeitetsuTweaks_hayDoesntNeedCooling>
+    <KeitetsuTweaks_hayDoesntNeedCooling_Desc>Hay no longer rots. Stored outside without a roof, it still deteriorates slowly.</KeitetsuTweaks_hayDoesntNeedCooling_Desc>
+    <KeitetsuTweaks_prettyPreciousMetals>Pretty precious metals</KeitetsuTweaks_prettyPreciousMetals>
+    <KeitetsuTweaks_prettyPreciousMetals_Desc>Gold and silver lying around have a beauty of 4 instead of -4. Things made of them are unchanged.</KeitetsuTweaks_prettyPreciousMetals_Desc>
+    <KeitetsuTweaks_strongerSteel>Stronger steel</KeitetsuTweaks_strongerSteel>
+    <KeitetsuTweaks_strongerSteel_Desc>Things made of steel have twice the hit points.</KeitetsuTweaks_strongerSteel_Desc>
 
     <!-- Buildings -->
     <KeitetsuTweaks_noDefaultStorageSettings>No default storage settings</KeitetsuTweaks_noDefaultStorageSettings>
@@ -70,6 +78,52 @@
     <KeitetsuTweaks_geneBankCapacity_Desc>Vanilla is 4.</KeitetsuTweaks_geneBankCapacity_Desc>
     <KeitetsuTweaks_movableAnomalies>Movable anomalies</KeitetsuTweaks_movableAnomalies>
     <KeitetsuTweaks_movableAnomalies_Desc>The void monolith and the warped obelisks can be claimed, uninstalled, reinstalled elsewhere and taken along on a gravship.</KeitetsuTweaks_movableAnomalies_Desc>
+    <KeitetsuTweaks_fullDeconstructReturn>Full deconstruct return</KeitetsuTweaks_fullDeconstructReturn>
+    <KeitetsuTweaks_fullDeconstructReturn_Desc>Deconstructing a building or floor returns all the resources it cost instead of half, so moving buildings that can't be uninstalled costs nothing.</KeitetsuTweaks_fullDeconstructReturn_Desc>
+    <KeitetsuTweaks_noBreakdowns>No breakdowns</KeitetsuTweaks_noBreakdowns>
+    <KeitetsuTweaks_noBreakdowns_Desc>Buildings no longer break down and need components for repairs. Buildings that are already broken stay broken until repaired.</KeitetsuTweaks_noBreakdowns_Desc>
+    <KeitetsuTweaks_minifiableCryptosleepCaskets>Movable cryptosleep caskets</KeitetsuTweaks_minifiableCryptosleepCaskets>
+    <KeitetsuTweaks_minifiableCryptosleepCaskets_Desc>Cryptosleep caskets, including ancient ones, can be uninstalled and moved. An occupied casket keeps its occupant.</KeitetsuTweaks_minifiableCryptosleepCaskets_Desc>
+    <KeitetsuTweaks_lagFreeLamps>Torches burn forever</KeitetsuTweaks_lagFreeLamps>
+    <KeitetsuTweaks_lagFreeLamps_Desc>Torch lamps, wall torches and darktorches no longer need wood. This also saves a little performance. Braziers and campfires still need fuel.</KeitetsuTweaks_lagFreeLamps_Desc>
+    <KeitetsuTweaks_ancientDeconstruction>Deconstructible ancient ruins</KeitetsuTweaks_ancientDeconstruction>
+    <KeitetsuTweaks_ancientDeconstruction_Desc>Ancient wrecks and ruins (rusted cars, warwalker remains, pipelines ...) can be deconstructed instead of only being attacked. They return steel slag chunks.</KeitetsuTweaks_ancientDeconstruction_Desc>
+    <KeitetsuTweaks_ancientDeconstructionMaterials>Return useful materials</KeitetsuTweaks_ancientDeconstructionMaterials>
+    <KeitetsuTweaks_ancientDeconstructionMaterials_Desc>Ancient ruins return steel and components by size instead of steel slag chunks.</KeitetsuTweaks_ancientDeconstructionMaterials_Desc>
+    <KeitetsuTweaks_unlockedIdeologyBuildings>Unlocked ideoligion buildings</KeitetsuTweaks_unlockedIdeologyBuildings>
+    <KeitetsuTweaks_unlockedIdeologyBuildings_Desc>Buildings, floors and apparel that need a meme or precept (altars, ideograms, slab beds, sleep accelerators, blindfolds, ideoligion floors ...) can be built and made by any colony.</KeitetsuTweaks_unlockedIdeologyBuildings_Desc>
+    <KeitetsuTweaks_cheapGravAnchors>Cheap grav anchors</KeitetsuTweaks_cheapGravAnchors>
+    <KeitetsuTweaks_cheapGravAnchors_Desc>A grav anchor costs 100 steel instead of plasteel, gravlite panels and spacer components.</KeitetsuTweaks_cheapGravAnchors_Desc>
+
+    <!-- Research -->
+    <KeitetsuTweaks_techTraversal>Tech traversal</KeitetsuTweaks_techTraversal>
+    <KeitetsuTweaks_techTraversal_Desc>Your colony's tech level grows with your research: once enough research of its current level is done, it moves up a level. Research above your tech level costs more, as in vanilla.</KeitetsuTweaks_techTraversal_Desc>
+    <KeitetsuTweaks_techTraversalAlwaysLowest>Start at the lowest level</KeitetsuTweaks_techTraversalAlwaysLowest>
+    <KeitetsuTweaks_techTraversalAlwaysLowest_Desc>The tech level starts at the lowest level below instead of your scenario's. A crashlanded colony then starts out neolithic and works its way up.</KeitetsuTweaks_techTraversalAlwaysLowest_Desc>
+    <KeitetsuTweaks_techTraversalLowestLevel>Lowest tech level: {0}</KeitetsuTweaks_techTraversalLowestLevel>
+    <KeitetsuTweaks_techTraversalLowestLevel_Desc>The tech level never drops below this. Vanilla has no research below neolithic.</KeitetsuTweaks_techTraversalLowestLevel_Desc>
+    <KeitetsuTweaks_techTraversalHighestLevel>Highest tech level: {0}</KeitetsuTweaks_techTraversalHighestLevel>
+    <KeitetsuTweaks_techTraversalHighestLevel_Desc>The tech level never rises above this. Research above it stays available, but always costs more.</KeitetsuTweaks_techTraversalHighestLevel_Desc>
+    <KeitetsuTweaks_techTraversalPercentNeeded>Research needed to advance: {0}</KeitetsuTweaks_techTraversalPercentNeeded>
+    <KeitetsuTweaks_techTraversalPercentNeeded_Desc>How much of the research of your current tech level has to be done before you move up.</KeitetsuTweaks_techTraversalPercentNeeded_Desc>
+    <KeitetsuTweaks_techTraversalCostIncrease>Extra cost per level above you: {0}</KeitetsuTweaks_techTraversalCostIncrease>
+    <KeitetsuTweaks_techTraversalCostIncrease_Desc>Research above your tech level costs this much more per level. Vanilla is 50 % and counts from industrial at most; this counts every level.</KeitetsuTweaks_techTraversalCostIncrease_Desc>
+    <KeitetsuTweaks_techTraversalCostDecrease>Discount per level below you: {0}</KeitetsuTweaks_techTraversalCostDecrease>
+    <KeitetsuTweaks_techTraversalCostDecrease_Desc>Research below your tech level costs this much less per level, up to 95 % off. Vanilla has no discount.</KeitetsuTweaks_techTraversalCostDecrease_Desc>
+    <KeitetsuTweaks_techTraversalShowCounter>Show tech level in the research window</KeitetsuTweaks_techTraversalShowCounter>
+    <KeitetsuTweaks_techTraversalShowCounter_Desc>The research window shows your tech level and how much of the selected project's level you have finished. Only in the vanilla research window.</KeitetsuTweaks_techTraversalShowCounter_Desc>
+    <KeitetsuTweaks_techTraversalHideHigherTech>Hide research above your tech level</KeitetsuTweaks_techTraversalHideHigherTech>
+    <KeitetsuTweaks_techTraversalHideHigherTech_Desc>The research window hides projects above your tech level until you reach it.</KeitetsuTweaks_techTraversalHideHigherTech_Desc>
+    <KeitetsuTweaks_techTraversalHideUnreachable>Hide research you can't start yet</KeitetsuTweaks_techTraversalHideUnreachable>
+    <KeitetsuTweaks_techTraversalHideUnreachable_Desc>The research window hides projects whose prerequisites aren't finished yet.</KeitetsuTweaks_techTraversalHideUnreachable_Desc>
+    <KeitetsuTweaks_techTraversalIgnoreTechprints>Don't count research that needs techprints</KeitetsuTweaks_techTraversalIgnoreTechprints>
+    <KeitetsuTweaks_techTraversalIgnoreTechprints_Desc>Research that needs techprints doesn't count towards the tech level, so you don't have to wait for techprints to advance.</KeitetsuTweaks_techTraversalIgnoreTechprints_Desc>
+    <KeitetsuTweaks_techTraversalOnlyOfficial>Only count vanilla and DLC research</KeitetsuTweaks_techTraversalOnlyOfficial>
+    <KeitetsuTweaks_techTraversalOnlyOfficial_Desc>Research added by mods doesn't count towards the tech level.</KeitetsuTweaks_techTraversalOnlyOfficial_Desc>
+    <KeitetsuTweaks_techTraversalExcludedMods>Mods whose research counts:</KeitetsuTweaks_techTraversalExcludedMods>
+    <KeitetsuTweaks_techTraversalExcludedMods_Desc>Untick a mod to leave its research out of the tech level.</KeitetsuTweaks_techTraversalExcludedMods_Desc>
+    <KeitetsuTweaks_techTraversalNoResearchMods>No active mod adds research.</KeitetsuTweaks_techTraversalNoResearchMods>
+    <KeitetsuTweaks_TechTraversalCounter>Your tech level: {0}. Finished {1} research: {2} of {3} ({4} needed to advance).</KeitetsuTweaks_TechTraversalCounter>
 
     <!-- Rooms and filth -->
     <KeitetsuTweaks_roomStatThresholds>Room stat thresholds: {0}</KeitetsuTweaks_roomStatThresholds>
@@ -90,6 +144,28 @@
     <KeitetsuTweaks_allRolesAreCapable_Desc>Ideoligion roles no longer stop their holders from doing other work, and shooting and melee specialists may use any weapon.</KeitetsuTweaks_allRolesAreCapable_Desc>
     <KeitetsuTweaks_artistsAreProductionSpecialists>Artists are production specialists</KeitetsuTweaks_artistsAreProductionSpecialists>
     <KeitetsuTweaks_artistsAreProductionSpecialists_Desc>An artistic skill of 6 also qualifies for the production specialist role.</KeitetsuTweaks_artistsAreProductionSpecialists_Desc>
+    <KeitetsuTweaks_dontGenerateRelations>No random relations</KeitetsuTweaks_dontGenerateRelations>
+    <KeitetsuTweaks_dontGenerateRelations_Desc>New pawns no longer get random family members or other relations among existing pawns. Relations from other sources, such as births, are unaffected.</KeitetsuTweaks_dontGenerateRelations_Desc>
+    <KeitetsuTweaks_dontPackFood>Don't pack food</KeitetsuTweaks_dontPackFood>
+    <KeitetsuTweaks_dontPackFood_Desc>Colonists no longer stuff meals into their inventory to carry around.</KeitetsuTweaks_dontPackFood_Desc>
+    <KeitetsuTweaks_insultingSpreeNerf>Milder insulting sprees</KeitetsuTweaks_insultingSpreeNerf>
+    <KeitetsuTweaks_insultingSpreeNerf_Desc>Insulting sprees count as major breaks instead of minor ones, so they only happen at lower mood. They are also rarer among major breaks and end sooner (1 to 8 hours instead of 10 to 18).</KeitetsuTweaks_insultingSpreeNerf_Desc>
+    <KeitetsuTweaks_lowerPrisonerExpectations>Lower prisoner expectations</KeitetsuTweaks_lowerPrisonerExpectations>
+    <KeitetsuTweaks_lowerPrisonerExpectations_Desc>Prisoners expect no more than "low", however wealthy your colony is.</KeitetsuTweaks_lowerPrisonerExpectations_Desc>
+    <KeitetsuTweaks_skilledStonecutting>Skilled stonecutting</KeitetsuTweaks_skilledStonecutting>
+    <KeitetsuTweaks_skilledStonecutting_Desc>Cutting stone blocks trains crafting, and skilled crafters cut faster.</KeitetsuTweaks_skilledStonecutting_Desc>
+    <KeitetsuTweaks_noBackstoryLimits>No backstory limits for meditation</KeitetsuTweaks_noBackstoryLimits>
+    <KeitetsuTweaks_noBackstoryLimits_Desc>Every pawn can use natural and artistic meditation focus types, whatever their backstory.</KeitetsuTweaks_noBackstoryLimits_Desc>
+    <KeitetsuTweaks_waitThisIsBetter>Higher royal apparel counts for lower titles</KeitetsuTweaks_waitThisIsBetter>
+    <KeitetsuTweaks_waitThisIsBetter_Desc>Royal apparel required by a title also satisfies every lower title, so a baron's clothes are good enough for a knight. Also works for modded apparel that uses the vanilla tags.</KeitetsuTweaks_waitThisIsBetter_Desc>
+    <KeitetsuTweaks_noMemeLimit>No meme limit</KeitetsuTweaks_noMemeLimit>
+    <KeitetsuTweaks_noMemeLimit_Desc>Ideoligions can have any number of memes instead of at most four. Fluid ideoligions keep their limits.</KeitetsuTweaks_noMemeLimit_Desc>
+    <KeitetsuTweaks_youLookFine>You look fine!</KeitetsuTweaks_youLookFine>
+    <KeitetsuTweaks_youLookFine_Desc>Colonists no longer go to the styling station on their own to change their look. You can still send them there.</KeitetsuTweaks_youLookFine_Desc>
+    <KeitetsuTweaks_properSuppression>Proper suppression</KeitetsuTweaks_properSuppression>
+    <KeitetsuTweaks_properSuppression_Desc>Slaves whose suppression is at or above the threshold below neither start nor join a slave rebellion.</KeitetsuTweaks_properSuppression_Desc>
+    <KeitetsuTweaks_suppressionThreshold>Suppression threshold: {0}</KeitetsuTweaks_suppressionThreshold>
+    <KeitetsuTweaks_suppressionThreshold_Desc>The suppression at which a slave counts as suppressed.</KeitetsuTweaks_suppressionThreshold_Desc>
 
     <!-- Apparel -->
     <KeitetsuTweaks_renderHairOverClothing>Render hair over clothing</KeitetsuTweaks_renderHairOverClothing>
@@ -98,6 +174,10 @@
     <KeitetsuTweaks_wearMasksWithHats_Desc>Masks (gas mask, war mask, cloth mask ...) can be worn together with a hat or helmet.</KeitetsuTweaks_wearMasksWithHats_Desc>
     <KeitetsuTweaks_gunlinksGiveMortarAccuracy>Gunlinks give mortar accuracy</KeitetsuTweaks_gunlinksGiveMortarAccuracy>
     <KeitetsuTweaks_gunlinksGiveMortarAccuracy_Desc>A gunlink also makes mortar shots land 7.5% closer to the target.</KeitetsuTweaks_gunlinksGiveMortarAccuracy_Desc>
+    <KeitetsuTweaks_disableDesiredApparel>No desired apparel</KeitetsuTweaks_disableDesiredApparel>
+    <KeitetsuTweaks_disableDesiredApparel_Desc>New ideoligions no longer get random desired apparel from their memes, the clothes their members want to wear.</KeitetsuTweaks_disableDesiredApparel_Desc>
+    <KeitetsuTweaks_slaveStrapsForNudists>Slave body straps for nudists</KeitetsuTweaks_slaveStrapsForNudists>
+    <KeitetsuTweaks_slaveStrapsForNudists_Desc>Slave body straps don't count as clothing, so nudists wearing them are still happy.</KeitetsuTweaks_slaveStrapsForNudists_Desc>
 
     <!-- Plants and trees -->
     <KeitetsuTweaks_tidyCropTextures>Tidy crop textures</KeitetsuTweaks_tidyCropTextures>
@@ -126,4 +206,45 @@
     <KeitetsuTweaks_randyFixes_Desc>Randy Random also sends regular trade caravans, visitors, travelers and orbital traders, like Cassandra and Phoebe.</KeitetsuTweaks_randyFixes_Desc>
     <KeitetsuTweaks_betterQuestRewards>More varied quest rewards</KeitetsuTweaks_betterQuestRewards>
     <KeitetsuTweaks_betterQuestRewards_Desc>Large item rewards can also be devilstrand, hyperweave, synthread, jade, good leather or wool, or obsidian (Odyssey), not only gold, plasteel and uranium.</KeitetsuTweaks_betterQuestRewards_Desc>
+    <KeitetsuTweaks_incidentPawnStats>Show offered pawns</KeitetsuTweaks_incidentPawnStats>
+    <KeitetsuTweaks_incidentPawnStats_Desc>Quests that offer a pawn (refugees, prisoners willing to join ...) show their details, so you know who you would get.</KeitetsuTweaks_incidentPawnStats_Desc>
+    <KeitetsuTweaks_infestationBlockingFloors>Infestation-blocking floors</KeitetsuTweaks_infestationBlockingFloors>
+    <KeitetsuTweaks_infestationBlockingFloors_Desc>Infestations don't start on floors made of stone or metal (stone tiles, flagstone, steel tiles, concrete ...). Hives from an infestation nearby can still spread onto them.</KeitetsuTweaks_infestationBlockingFloors_Desc>
+    <KeitetsuTweaks_orbitalTraderAlert>Orbital trader alert</KeitetsuTweaks_orbitalTraderAlert>
+    <KeitetsuTweaks_orbitalTraderAlert_Desc>An alert shows while an orbital trader is in range of a map with a powered comms console.</KeitetsuTweaks_orbitalTraderAlert_Desc>
+    <KeitetsuTweaks_traderPawnAlert>Trader alert</KeitetsuTweaks_traderPawnAlert>
+    <KeitetsuTweaks_traderPawnAlert_Desc>An alert shows while a trader you can trade with is on one of your maps. Clicking it jumps to the trader.</KeitetsuTweaks_traderPawnAlert_Desc>
+    <KeitetsuTweaks_dynamicPopulation>Colony size</KeitetsuTweaks_dynamicPopulation>
+    <KeitetsuTweaks_dynamicPopulation_Desc>Sets the colony sizes the storyteller aims for, for every storyteller. The larger the sizes, the more often new people join before the storyteller holds back. Prisoners, slaves and children count partly.</KeitetsuTweaks_dynamicPopulation_Desc>
+    <KeitetsuTweaks_populationCriticallyLow>Critically low: {0}</KeitetsuTweaks_populationCriticallyLow>
+    <KeitetsuTweaks_populationCriticallyLow_Desc>Up to this size, new people join as often as possible. Vanilla: 0.</KeitetsuTweaks_populationCriticallyLow_Desc>
+    <KeitetsuTweaks_populationLow>Low: {0}</KeitetsuTweaks_populationLow>
+    <KeitetsuTweaks_populationLow_Desc>Vanilla: 1.</KeitetsuTweaks_populationLow_Desc>
+    <KeitetsuTweaks_populationTypical>Typical: {0}</KeitetsuTweaks_populationTypical>
+    <KeitetsuTweaks_populationTypical_Desc>Vanilla: 4.</KeitetsuTweaks_populationTypical_Desc>
+    <KeitetsuTweaks_populationHigh>High: {0}</KeitetsuTweaks_populationHigh>
+    <KeitetsuTweaks_populationHigh_Desc>Vanilla: 7.</KeitetsuTweaks_populationHigh_Desc>
+    <KeitetsuTweaks_populationCriticallyHigh>Critically high: {0}</KeitetsuTweaks_populationCriticallyHigh>
+    <KeitetsuTweaks_populationCriticallyHigh_Desc>From this size on, the storyteller stops sending new people. Vanilla: 11.</KeitetsuTweaks_populationCriticallyHigh_Desc>
+    <KeitetsuTweaks_populationMaximum>Maximum: {0}</KeitetsuTweaks_populationMaximum>
+    <KeitetsuTweaks_populationMaximum_Desc>At this size, the storyteller works against further growth the most. Vanilla: 20.</KeitetsuTweaks_populationMaximum_Desc>
+    <KeitetsuTweaks_raidStrategies>Raid strategies</KeitetsuTweaks_raidStrategies>
+    <KeitetsuTweaks_raidStrategies_Desc>Choose which strategies raiders may use. A faction that could only use strategies you switched off doesn't raid.</KeitetsuTweaks_raidStrategies_Desc>
+    <KeitetsuTweaks_raidStrategyList_Desc>Ticked strategies can be used. How raiders arrive (walking in, drop pods ...) is not affected.</KeitetsuTweaks_raidStrategyList_Desc>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttack>Attack right away</KeitetsuTweaks_RaidStrategy_ImmediateAttack>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttackSmart>Attack right away, avoiding turrets and traps</KeitetsuTweaks_RaidStrategy_ImmediateAttackSmart>
+    <KeitetsuTweaks_RaidStrategy_StageThenAttack>Gather, then attack</KeitetsuTweaks_RaidStrategy_StageThenAttack>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttackSappers>Sappers (dig through walls and mountains)</KeitetsuTweaks_RaidStrategy_ImmediateAttackSappers>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttackBreaching>Breachers (break through walls)</KeitetsuTweaks_RaidStrategy_ImmediateAttackBreaching>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttackBreachingSmart>Breachers, avoiding turrets and traps</KeitetsuTweaks_RaidStrategy_ImmediateAttackBreachingSmart>
+    <KeitetsuTweaks_RaidStrategy_Siege>Siege</KeitetsuTweaks_RaidStrategy_Siege>
+    <KeitetsuTweaks_RaidStrategy_EmergeFromWater>Emerge from water</KeitetsuTweaks_RaidStrategy_EmergeFromWater>
+    <KeitetsuTweaks_RaidStrategy_ShamblerAssault>Shambler assault</KeitetsuTweaks_RaidStrategy_ShamblerAssault>
+    <KeitetsuTweaks_RaidStrategy_PsychicRitualSiege>Psychic ritual siege</KeitetsuTweaks_RaidStrategy_PsychicRitualSiege>
+
+    <!-- Alerts -->
+    <KeitetsuTweaks_OrbitalTraderAlert>Orbital trader</KeitetsuTweaks_OrbitalTraderAlert>
+    <KeitetsuTweaks_OrbitalTraderAlert_Desc>An orbital trader is in range. Use a comms console to trade before it leaves:</KeitetsuTweaks_OrbitalTraderAlert_Desc>
+    <KeitetsuTweaks_TraderPawnAlert>Trader on the map</KeitetsuTweaks_TraderPawnAlert>
+    <KeitetsuTweaks_TraderPawnAlert_Desc>A trader you can trade with is on your map:</KeitetsuTweaks_TraderPawnAlert_Desc>
 </LanguageData>

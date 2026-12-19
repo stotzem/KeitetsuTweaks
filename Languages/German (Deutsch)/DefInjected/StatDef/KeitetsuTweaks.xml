@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The stat only exists while "Skilled stonecutting" is on (see Patches/Colonists.xml). -->
+<LanguageData>
+    <KeitetsuTweaks_StonecuttingSpeed.label>Steinbearbeitungsgeschwindigkeit</KeitetsuTweaks_StonecuttingSpeed.label>
+    <KeitetsuTweaks_StonecuttingSpeed.description>Wie schnell diese Person Steinbrocken zu Steinblöcken schneidet.</KeitetsuTweaks_StonecuttingSpeed.description>
+</LanguageData>

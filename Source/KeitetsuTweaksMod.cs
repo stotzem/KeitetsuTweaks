@@ -35,6 +35,8 @@ namespace KeitetsuTweaks
             base.WriteSettings();
             RoomStatThresholds.Apply();
             TableSearchRadius.Apply();
+            FullDeconstructReturn.Apply();
+            TechTraversal.Update();
         }
     }
 }

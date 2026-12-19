@@ -1,5 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
+using KeitetsuTweaks.Tweaks;
+using RimWorld;
 using UnityEngine;
 using Verse;
 
@@ -107,7 +110,8 @@ namespace KeitetsuTweaks
                 new Group("Colony")
                     .Add(new Section("ItemsAndFood", ItemsAndFood))
                     .Add(new Section("Buildings", Buildings))
-                    .Add(new Section("RoomsAndFilth", RoomsAndFilth)),
+                    .Add(new Section("RoomsAndFilth", RoomsAndFilth))
+                    .Add(new Section("Research", Research)),
                 new Group("People")
                     .Add(new Section("Colonists", Colonists))
                     .Add(new Section("Apparel", Apparel)),
@@ -139,6 +143,9 @@ namespace KeitetsuTweaks
             {
                 IntSlider(l, nameof(s.tableSearchRadiusValue), ref s.tableSearchRadiusValue, 10, 150);
             }
+            Check(l, nameof(s.hayDoesntNeedCooling), ref s.hayDoesntNeedCooling);
+            Check(l, nameof(s.prettyPreciousMetals), ref s.prettyPreciousMetals);
+            Check(l, nameof(s.strongerSteel), ref s.strongerSteel);
         }
 
         private static void Buildings(Listing_Standard l, KeitetsuTweaksSettings s)
@@ -151,6 +158,39 @@ namespace KeitetsuTweaks
                 IntSlider(l, nameof(s.linkablesRange), ref s.linkablesRange, 10, 100);
             }
             Check(l, nameof(s.sterileTilesArentUgly), ref s.sterileTilesArentUgly);
+            Check(l, nameof(s.fullDeconstructReturn), ref s.fullDeconstructReturn);
+            Check(l, nameof(s.noBreakdowns), ref s.noBreakdowns);
+            Check(l, nameof(s.minifiableCryptosleepCaskets), ref s.minifiableCryptosleepCaskets);
+            Check(l, nameof(s.lagFreeLamps), ref s.lagFreeLamps);
+            Check(l, nameof(s.ancientDeconstruction), ref s.ancientDeconstruction);
+            if (s.ancientDeconstruction)
+            {
+                SubCheck(l, nameof(s.ancientDeconstructionMaterials), ref s.ancientDeconstructionMaterials);
+            }
+        }
+
+        private static void Research(Listing_Standard l, KeitetsuTweaksSettings s)
+        {
+            Check(l, nameof(s.techTraversal), ref s.techTraversal);
+            if (!s.techTraversal)
+            {
+                return;
+            }
+            SubCheck(l, nameof(s.techTraversalAlwaysLowest), ref s.techTraversalAlwaysLowest);
+            LevelSlider(l, nameof(s.techTraversalLowestLevel), ref s.techTraversalLowestLevel);
+            LevelSlider(l, nameof(s.techTraversalHighestLevel), ref s.techTraversalHighestLevel);
+            PercentSlider(l, nameof(s.techTraversalPercentNeeded), ref s.techTraversalPercentNeeded, 0.05f, 1f, indent: true);
+            PercentSlider(l, nameof(s.techTraversalCostIncrease), ref s.techTraversalCostIncrease, 0f, 2f, indent: true);
+            PercentSlider(l, nameof(s.techTraversalCostDecrease), ref s.techTraversalCostDecrease, 0f, 0.5f, indent: true);
+            SubCheck(l, nameof(s.techTraversalShowCounter), ref s.techTraversalShowCounter);
+            SubCheck(l, nameof(s.techTraversalHideHigherTech), ref s.techTraversalHideHigherTech);
+            SubCheck(l, nameof(s.techTraversalHideUnreachable), ref s.techTraversalHideUnreachable);
+            SubCheck(l, nameof(s.techTraversalIgnoreTechprints), ref s.techTraversalIgnoreTechprints);
+            SubCheck(l, nameof(s.techTraversalOnlyOfficial), ref s.techTraversalOnlyOfficial);
+            if (!s.techTraversalOnlyOfficial)
+            {
+                ExcludedModsList(l, s);
+            }
         }
 
         private static void RoomsAndFilth(Listing_Standard l, KeitetsuTweaksSettings s)
@@ -164,6 +204,11 @@ namespace KeitetsuTweaks
         {
             Check(l, nameof(s.noDebuffForBanishing), ref s.noDebuffForBanishing);
             Check(l, nameof(s.endlessRecreation), ref s.endlessRecreation);
+            Check(l, nameof(s.dontGenerateRelations), ref s.dontGenerateRelations);
+            Check(l, nameof(s.dontPackFood), ref s.dontPackFood);
+            Check(l, nameof(s.insultingSpreeNerf), ref s.insultingSpreeNerf);
+            Check(l, nameof(s.lowerPrisonerExpectations), ref s.lowerPrisonerExpectations);
+            Check(l, nameof(s.skilledStonecutting), ref s.skilledStonecutting);
         }
 
         private static void Apparel(Listing_Standard l, KeitetsuTweaksSettings s)
@@ -181,6 +226,32 @@ namespace KeitetsuTweaks
         {
             Check(l, nameof(s.randyFixes), ref s.randyFixes);
             Check(l, nameof(s.betterQuestRewards), ref s.betterQuestRewards);
+            Check(l, nameof(s.incidentPawnStats), ref s.incidentPawnStats);
+            Check(l, nameof(s.infestationBlockingFloors), ref s.infestationBlockingFloors);
+            Check(l, nameof(s.orbitalTraderAlert), ref s.orbitalTraderAlert);
+            Check(l, nameof(s.traderPawnAlert), ref s.traderPawnAlert);
+            Check(l, nameof(s.dynamicPopulation), ref s.dynamicPopulation);
+            if (s.dynamicPopulation)
+            {
+                IntSlider(l, nameof(s.populationCriticallyLow), ref s.populationCriticallyLow, 0, 50);
+                IntSlider(l, nameof(s.populationLow), ref s.populationLow, 1, 60);
+                IntSlider(l, nameof(s.populationTypical), ref s.populationTypical, 2, 70);
+                IntSlider(l, nameof(s.populationHigh), ref s.populationHigh, 3, 80);
+                IntSlider(l, nameof(s.populationCriticallyHigh), ref s.populationCriticallyHigh, 4, 90);
+                IntSlider(l, nameof(s.populationMaximum), ref s.populationMaximum, 5, 100);
+                // Keep the sizes in order, so the sliders show what the storyteller uses.
+                int[] sizes = DynamicPopulation.Sizes(s);
+                s.populationLow = sizes[1];
+                s.populationTypical = sizes[2];
+                s.populationHigh = sizes[3];
+                s.populationCriticallyHigh = sizes[4];
+                s.populationMaximum = sizes[5];
+            }
+            Check(l, nameof(s.raidStrategies), ref s.raidStrategies);
+            if (s.raidStrategies)
+            {
+                RaidStrategyList(l, s);
+            }
         }
 
         private static void Royalty(Listing_Standard l, KeitetsuTweaksSettings s)
@@ -189,6 +260,8 @@ namespace KeitetsuTweaks
             Check(l, nameof(s.animaGrassNeverDies), ref s.animaGrassNeverDies);
             Check(l, nameof(s.meditationNoArtificialBuildings), ref s.meditationNoArtificialBuildings);
             Check(l, nameof(s.replantableAnima), ref s.replantableAnima);
+            Check(l, nameof(s.noBackstoryLimits), ref s.noBackstoryLimits);
+            Check(l, nameof(s.waitThisIsBetter), ref s.waitThisIsBetter);
         }
 
         private static void Ideology(Listing_Standard l, KeitetsuTweaksSettings s)
@@ -197,6 +270,16 @@ namespace KeitetsuTweaks
             Check(l, nameof(s.artistsAreProductionSpecialists), ref s.artistsAreProductionSpecialists);
             Check(l, nameof(s.gauranlenNoArtificialBuildings), ref s.gauranlenNoArtificialBuildings);
             Check(l, nameof(s.replantableGauranlen), ref s.replantableGauranlen);
+            Check(l, nameof(s.unlockedIdeologyBuildings), ref s.unlockedIdeologyBuildings);
+            Check(l, nameof(s.disableDesiredApparel), ref s.disableDesiredApparel);
+            Check(l, nameof(s.slaveStrapsForNudists), ref s.slaveStrapsForNudists);
+            Check(l, nameof(s.noMemeLimit), ref s.noMemeLimit);
+            Check(l, nameof(s.youLookFine), ref s.youLookFine);
+            Check(l, nameof(s.properSuppression), ref s.properSuppression);
+            if (s.properSuppression)
+            {
+                PercentSlider(l, nameof(s.suppressionThreshold), ref s.suppressionThreshold, 0.1f, 1f, indent: true);
+            }
         }
 
         private static void Biotech(Listing_Standard l, KeitetsuTweaksSettings s)
@@ -224,6 +307,74 @@ namespace KeitetsuTweaks
         private static void Odyssey(Listing_Standard l, KeitetsuTweaksSettings s)
         {
             Check(l, nameof(s.replantableArchean), ref s.replantableArchean);
+            Check(l, nameof(s.cheapGravAnchors), ref s.cheapGravAnchors);
+        }
+
+        /// <summary>A checkbox per raid strategy (except friendly reinforcements); checked ones can be used.</summary>
+        private static void RaidStrategyList(Listing_Standard l, KeitetsuTweaksSettings s)
+        {
+            HashSet<string> disabled = KeitetsuTweaksSettings.ParseList(s.disabledRaidStrategies);
+            bool changed = false;
+            Indented(l, () =>
+            {
+                foreach (RaidStrategyDef def in DefDatabase<RaidStrategyDef>.AllDefs.OrderBy(d => d.defName))
+                {
+                    if (def == RaidStrategyDefOf.ImmediateAttackFriendly)
+                    {
+                        continue;
+                    }
+                    string key = "KeitetsuTweaks_RaidStrategy_" + def.defName;
+                    string label = key.CanTranslate() ? key.Translate().ToString() : GenText.SplitCamelCase(def.defName);
+                    bool on = !disabled.Contains(def.defName);
+                    bool wasOn = on;
+                    l.CheckboxLabeled(label, ref on);
+                    if (on != wasOn)
+                    {
+                        if (on) disabled.Remove(def.defName); else disabled.Add(def.defName);
+                        changed = true;
+                    }
+                }
+                Description(l, "raidStrategyList");
+            });
+            if (changed)
+            {
+                s.disabledRaidStrategies = KeitetsuTweaksSettings.FormatList(disabled);
+            }
+        }
+
+        /// <summary>A checkbox per mod that adds research; checked ones are counted for the tech level.</summary>
+        private static void ExcludedModsList(Listing_Standard l, KeitetsuTweaksSettings s)
+        {
+            HashSet<string> excluded = KeitetsuTweaksSettings.ParseList(s.techTraversalExcludedMods);
+            bool changed = false;
+            Indented(l, () =>
+            {
+                l.Label("KeitetsuTweaks_techTraversalExcludedMods".Translate());
+                List<ModContentPack> mods = TechTraversal.ResearchMods();
+                if (mods.Count == 0)
+                {
+                    GUI.color = ColoredText.SubtleGrayColor;
+                    l.Label("KeitetsuTweaks_techTraversalNoResearchMods".Translate());
+                    GUI.color = Color.white;
+                }
+                foreach (ModContentPack mod in mods)
+                {
+                    string id = mod.PackageIdPlayerFacing.ToLowerInvariant();
+                    bool counted = !excluded.Contains(id);
+                    bool wasCounted = counted;
+                    l.CheckboxLabeled(mod.Name, ref counted);
+                    if (counted != wasCounted)
+                    {
+                        if (counted) excluded.Remove(id); else excluded.Add(id);
+                        changed = true;
+                    }
+                }
+                Description(l, "techTraversalExcludedMods");
+            });
+            if (changed)
+            {
+                s.techTraversalExcludedMods = KeitetsuTweaksSettings.FormatList(excluded);
+            }
         }
 
         /// <summary>
@@ -281,25 +432,70 @@ namespace KeitetsuTweaks
             Description(l, field);
         }
 
-        /// <summary>An indented whole-number slider below its checkbox; the label gets the value as {0}.</summary>
-        private static void IntSlider(Listing_Standard l, string field, ref int value, int min, int max)
+        /// <summary>An indented checkbox for an option that belongs to the checkbox above it.</summary>
+        private static void SubCheck(Listing_Standard l, string field, ref bool value)
+        {
+            bool result = value;
+            Indented(l, () => Check(l, field, ref result));
+            value = result;
+        }
+
+        /// <summary>Draws <paramref name="draw"/> indented by <see cref="IndentWidth"/>.</summary>
+        private static void Indented(Listing_Standard l, Action draw)
         {
             l.Indent(IndentWidth);
             l.ColumnWidth -= IndentWidth;
-            string label = ("KeitetsuTweaks_" + field).Translate(value);
-            value = Mathf.RoundToInt(l.SliderLabeled(label, value, min, max));
-            Description(l, field);
+            draw();
             l.ColumnWidth += IndentWidth;
             l.Outdent(IndentWidth);
         }
 
-        /// <summary>A multiplier slider shown in percent and rounded to 5 %.</summary>
-        private static void PercentSlider(Listing_Standard l, string field, ref float value, float min, float max)
+        /// <summary>An indented slider over the tech levels; the label gets the level as {0}.</summary>
+        private static void LevelSlider(Listing_Standard l, string field, ref int value)
         {
-            string label = Label(field).Formatted(value.ToStringPercent());
-            float result = l.SliderLabeled(label, value, min, max);
-            value = Mathf.Round(result * 20f) / 20f;
-            Description(l, field);
+            TechLevel[] levels = TechTraversal.Levels;
+            int index = Mathf.Max(0, Array.IndexOf(levels, (TechLevel)value));
+            Indented(l, () =>
+            {
+                string label = ("KeitetsuTweaks_" + field).Translate(levels[index].ToStringHuman().CapitalizeFirst());
+                index = Mathf.RoundToInt(l.SliderLabeled(label, index, 0, levels.Length - 1));
+                Description(l, field);
+            });
+            value = (int)levels[index];
+        }
+
+        /// <summary>An indented whole-number slider below its checkbox; the label gets the value as {0}.</summary>
+        private static void IntSlider(Listing_Standard l, string field, ref int value, int min, int max)
+        {
+            int result = value;
+            Indented(l, () =>
+            {
+                string label = ("KeitetsuTweaks_" + field).Translate(result);
+                result = Mathf.RoundToInt(l.SliderLabeled(label, result, min, max));
+                Description(l, field);
+            });
+            value = result;
+        }
+
+        /// <summary>A slider shown in percent and rounded to 5 %, indented below its checkbox if <paramref name="indent"/>.</summary>
+        private static void PercentSlider(Listing_Standard l, string field, ref float value, float min, float max, bool indent = false)
+        {
+            float result = value;
+            void Draw()
+            {
+                string label = Label(field).Formatted(result.ToStringPercent());
+                result = Mathf.Round(l.SliderLabeled(label, result, min, max) * 20f) / 20f;
+                Description(l, field);
+            }
+            if (indent)
+            {
+                Indented(l, Draw);
+            }
+            else
+            {
+                Draw();
+            }
+            value = result;
         }
     }
 }

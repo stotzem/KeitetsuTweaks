@@ -53,4 +53,120 @@
         </operations>
     </Operation>
 
+    <!-- Don't pack food: colonists no longer stuff meals into their inventory. The think tree
+         only packs food while the food need is above the threshold, which can't exceed 100%. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>dontPackFood</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThinkTreeDef[defName="Humanlike"]//li[@Class="ThinkNode_ConditionalNeedPercentageAbove"][need="Food"][subNodes/li[@Class="JobGiver_PackFood"]]/threshold</xpath>
+                <value>
+                    <threshold>1.01</threshold>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Milder insulting sprees: insulting sprees count as major breaks, so they happen less
+         often and only at lower mood, are rarer among major breaks and end sooner. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>insultingSpreeNerf</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/MentalBreakDef[defName="InsultingSpree" or defName="TargetedInsultingSpree"]/intensity</xpath>
+                <value>
+                    <intensity>Major</intensity>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/MentalBreakDef[defName="InsultingSpree" or defName="TargetedInsultingSpree"]/baseCommonality</xpath>
+                <value>
+                    <baseCommonality>0.15</baseCommonality>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/MentalStateDef[defName="InsultingSpree"]/minTicksBeforeRecovery</xpath>
+                <value>
+                    <minTicksBeforeRecovery>2500</minTicksBeforeRecovery>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/MentalStateDef[defName="InsultingSpree"]/maxTicksBeforeRecovery</xpath>
+                <value>
+                    <maxTicksBeforeRecovery>20000</maxTicksBeforeRecovery>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Skilled stonecutting: cutting stone blocks trains crafting, and skilled crafters cut
+         faster. The new stat works like the vanilla crafting speed stats. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>skilledStonecutting</setting>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs</xpath>
+                <value>
+                    <StatDef>
+                        <defName>KeitetsuTweaks_StonecuttingSpeed</defName>
+                        <label>stonecutting speed</label>
+                        <description>How fast this person cuts stone chunks into blocks.</description>
+                        <category>PawnWork</category>
+                        <defaultBaseValue>1</defaultBaseValue>
+                        <minValue>0.1</minValue>
+                        <toStringStyle>PercentZero</toStringStyle>
+                        <statFactors>
+                            <li>WorkSpeedGlobal</li>
+                        </statFactors>
+                        <skillNeedFactors>
+                            <li Class="SkillNeed_BaseBonus">
+                                <skill>Crafting</skill>
+                                <baseValue>0.6</baseValue>
+                                <bonusPerLevel>0.08</bonusPerLevel>
+                            </li>
+                        </skillNeedFactors>
+                        <capacityFactors>
+                            <li>
+                                <capacity>Manipulation</capacity>
+                                <weight>1</weight>
+                            </li>
+                            <li>
+                                <capacity>Sight</capacity>
+                                <weight>0.3</weight>
+                                <max>1</max>
+                            </li>
+                        </capacityFactors>
+                        <displayPriorityInCategory>3000</displayPriorityInCategory>
+                    </StatDef>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[@Name="MakeStoneBlocksBase"]/workSpeedStat</xpath>
+                <value>
+                    <workSpeedStat>KeitetsuTweaks_StonecuttingSpeed</workSpeedStat>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[@Name="MakeStoneBlocksBase"]/workSkillLearnFactor</xpath>
+                <value>
+                    <workSkillLearnFactor>0.25</workSkillLearnFactor>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- No backstory limits for meditation: every pawn can use natural and artistic meditation
+         focus, whatever their backstory. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>noBackstoryLimits</setting>
+        <operations>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/MeditationFocusDef[defName="Natural"]/requiredBackstoriesAny</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/MeditationFocusDef[defName="Artistic"]/incompatibleBackstoriesAny</xpath>
+            </li>
+        </operations>
+    </Operation>
+
 </Patch>

@@ -51,4 +51,32 @@
         </operations>
     </Operation>
 
+    <!-- No desired apparel: memes no longer pick random desired apparel (the clothes ideoligions
+         want their members to wear). -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>disableDesiredApparel</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationReplace">
+                <xpath>/Defs/MemeDef/selectOneOrNone/noneChance</xpath>
+                <value>
+                    <noneChance>1</noneChance>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Slave straps for nudists: body straps don't count as clothing, so nudists and slaves
+         wearing them aren't upset about being clothed. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>slaveStrapsForNudists</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="Apparel_BodyStrap"]/apparel</xpath>
+                <value>
+                    <countsAsClothingForNudity>false</countsAsClothingForNudity>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
 </Patch>

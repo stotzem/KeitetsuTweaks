@@ -12,6 +12,11 @@ Colonists eat cooked meals first
 Survival meals and pemmican stay in stock for caravans
 [*][b]Table search radius[/b]
 Colonists walk further to find a table (adjustable)
+[*][b]Hay doesn't need cooling[/b]
+[*][b]Pretty precious metals[/b]
+Gold and silver lying around are pretty instead of ugly
+[*][b]Stronger steel[/b]
+Twice the hit points for things made of steel
 [/list]
 [h3]Buildings[/h3]
 [list]
@@ -23,6 +28,14 @@ Turrets are reloaded as soon as they have used some ammo
 Tool cabinets, vitals monitors, gene banks etc. link over a larger distance and through walls (adjustable)
 [*][b]Sterile tiles aren't ugly[/b]
 Beauty 0 instead of -1
+[*][b]Full deconstruct return[/b]
+Deconstructing returns all resources instead of half
+[*][b]No breakdowns[/b]
+[*][b]Movable cryptosleep caskets[/b]
+[*][b]Torches burn forever[/b]
+Torch lamps, wall torches and darktorches need no wood
+[*][b]Deconstructible ancient ruins[/b]
+Wrecks and ruins return slag, or steel and components
 [/list]
 [h3]Rooms and filth[/h3]
 [list]
@@ -31,11 +44,24 @@ Rooms reach [i]impressive[/i], [i]rich[/i] or [i]spacious[/i] sooner (adjustable
 [*][b]Filth vanishes with rain and time[/b]
 Rain washes away all filth, old filth vanishes after about two weeks
 [/list]
+[h3]Research[/h3]
+[list]
+[*][b]Tech traversal[/b]
+Your tech level grows with your research, with adjustable research costs, hidden research and a counter in the research window
+[/list]
 [h3]Colonists[/h3]
 [list]
 [*][b]No mood penalty for banishing[/b]
 [*][b]Endless recreation[/b]
 Idle colonists enjoy recreation instead of wandering around
+[*][b]No random relations[/b]
+New pawns get no random family members
+[*][b]Don't pack food[/b]
+[*][b]Milder insulting sprees[/b]
+Major instead of minor break, rarer and shorter
+[*][b]Lower prisoner expectations[/b]
+[*][b]Skilled stonecutting[/b]
+Cutting stone trains crafting, skilled crafters cut faster
 [/list]
 [h3]Apparel[/h3]
 [list]
@@ -54,6 +80,15 @@ Rice and haygrass fields look orderly
 Randy sends caravans, visitors and orbital traders more often
 [*][b]More varied quest rewards[/b]
 Devilstrand, hyperweave, synthread, jade, leather, wool and obsidian besides gold, plasteel and uranium
+[*][b]Show offered pawns[/b]
+Quests that offer a pawn show their details
+[*][b]Infestation-blocking floors[/b]
+No infestations on stone or metal floors
+[*][b]Orbital trader alert[/b] and [b]trader alert[/b]
+[*][b]Colony size[/b]
+Set the colony sizes the storyteller aims for
+[*][b]Raid strategies[/b]
+Switch off sieges, sappers, breachers and other strategies
 [/list]
 [h3]Royalty[/h3]
 [list]
@@ -62,6 +97,9 @@ Devilstrand, hyperweave, synthread, jade, leather, wool and obsidian besides gol
 [*][b]Meditation ignores nearby buildings[/b]
 Anima tree, nature shrines and animus stones
 [*][b]Replantable anima trees[/b]
+[*][b]No backstory limits for meditation[/b]
+Everyone can use natural and artistic meditation focus
+[*][b]Higher royal apparel counts for lower titles[/b]
 [/list]
 [h3]Ideology[/h3]
 [list]
@@ -71,6 +109,15 @@ Roles no longer disable work, specialists may use any weapon
 Artistic skill also qualifies for the role
 [*][b]Gauranlen trees ignore nearby buildings[/b]
 [*][b]Replantable Gauranlen trees[/b]
+[*][b]Unlocked ideoligion buildings[/b]
+Altars, slab beds, sleep accelerators, ideoligion floors etc. without the meme
+[*][b]No desired apparel[/b]
+[*][b]Slave body straps for nudists[/b]
+[*][b]No meme limit[/b]
+[*][b]You look fine![/b]
+Colonists stop going to the styling station on their own
+[*][b]Proper suppression[/b]
+Suppressed slaves don't rebel (adjustable threshold)
 [/list]
 [h3]Biotech[/h3]
 [list]
@@ -90,6 +137,8 @@ Together with [i]Filth vanishes with rain and time[/i]
 [h3]Odyssey[/h3]
 [list]
 [*][b]Replantable archean trees[/b]
+[*][b]Cheap grav anchors[/b]
+100 steel
 [/list]
 
 [h2]Compatibility[/h2]
@@ -98,6 +147,7 @@ Together with [i]Filth vanishes with rain and time[/i]
 [*]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
 [*]Can be added to or removed from an existing save
 [*]Many tweaks are inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] by FrozenSnowFox. Don't turn on the same tweak in both mods.
+[*]Many tweaks are also inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] by Neronix17. Don't turn on the same tweak in both mods.
 [*]Endless recreation is inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] by seobongzu. Don't use both at the same time.
 [/list]
 

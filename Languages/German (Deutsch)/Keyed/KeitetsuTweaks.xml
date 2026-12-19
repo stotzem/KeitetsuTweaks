@@ -6,38 +6,40 @@
     <KeitetsuTweaks_RestartNeeded>Starte das Spiel neu, damit deine Änderungen wirken.</KeitetsuTweaks_RestartNeeded>
 
     <KeitetsuTweaks_Group_Colony>Kolonie</KeitetsuTweaks_Group_Colony>
-    <KeitetsuTweaks_Group_Colony_Desc>Tweaks für deine Basis: Gegenstände, Nahrung, Gebäude und Räume.</KeitetsuTweaks_Group_Colony_Desc>
+    <KeitetsuTweaks_Group_Colony_Desc>Tweaks für deine Basis: Gegenstände, Nahrung, Gebäude, Räume und Forschung.</KeitetsuTweaks_Group_Colony_Desc>
     <KeitetsuTweaks_Group_People>Bewohner</KeitetsuTweaks_Group_People>
-    <KeitetsuTweaks_Group_People_Desc>Tweaks für deine Kolonisten: Stimmung, Bedürfnisse und Kleidung.</KeitetsuTweaks_Group_People_Desc>
+    <KeitetsuTweaks_Group_People_Desc>Tweaks für deine Kolonisten und Gefangenen: Stimmung, Bedürfnisse, Arbeit und Kleidung.</KeitetsuTweaks_Group_People_Desc>
     <KeitetsuTweaks_Group_World>Welt</KeitetsuTweaks_Group_World>
-    <KeitetsuTweaks_Group_World_Desc>Tweaks für Pflanzen, den Erzähler und Quests.</KeitetsuTweaks_Group_World_Desc>
+    <KeitetsuTweaks_Group_World_Desc>Tweaks für Pflanzen, den Erzähler, Überfälle, Händler und Quests.</KeitetsuTweaks_Group_World_Desc>
     <KeitetsuTweaks_Group_DLCs>DLCs</KeitetsuTweaks_Group_DLCs>
     <KeitetsuTweaks_Group_DLCs_Desc>Tweaks für die DLCs. Nur aktive DLCs werden angezeigt.</KeitetsuTweaks_Group_DLCs_Desc>
 
     <KeitetsuTweaks_Section_ItemsAndFood>Gegenstände und Nahrung</KeitetsuTweaks_Section_ItemsAndFood>
-    <KeitetsuTweaks_Section_ItemsAndFood_Desc>Stapelbare Brocken, was als Mahlzeit gilt und wo Kolonisten nach einem Tisch suchen.</KeitetsuTweaks_Section_ItemsAndFood_Desc>
+    <KeitetsuTweaks_Section_ItemsAndFood_Desc>Stapelbare Brocken, was als Mahlzeit gilt, wo Kolonisten nach einem Tisch suchen, und ein paar Rohstoffe.</KeitetsuTweaks_Section_ItemsAndFood_Desc>
     <KeitetsuTweaks_Section_Buildings>Gebäude</KeitetsuTweaks_Section_Buildings>
-    <KeitetsuTweaks_Section_Buildings_Desc>Lagereinstellungen, Nachladen von Geschütztürmen, Reichweite angeschlossener Bauwerke und Schönheit von Böden.</KeitetsuTweaks_Section_Buildings_Desc>
+    <KeitetsuTweaks_Section_Buildings_Desc>Lagereinstellungen, Nachladen von Geschütztürmen, Reichweite angeschlossener Bauwerke, Schönheit von Böden, Abriss, Defekte und Fackeln.</KeitetsuTweaks_Section_Buildings_Desc>
     <KeitetsuTweaks_Section_RoomsAndFilth>Räume und Schmutz</KeitetsuTweaks_Section_RoomsAndFilth>
     <KeitetsuTweaks_Section_RoomsAndFilth_Desc>Wie beeindruckend und geräumig Räume sein müssen, und Schmutz, der von selbst verschwindet.</KeitetsuTweaks_Section_RoomsAndFilth_Desc>
+    <KeitetsuTweaks_Section_Research>Forschung</KeitetsuTweaks_Section_Research>
+    <KeitetsuTweaks_Section_Research_Desc>Eine Technologiestufe, die mit deiner Forschung wächst.</KeitetsuTweaks_Section_Research_Desc>
     <KeitetsuTweaks_Section_Colonists>Kolonisten</KeitetsuTweaks_Section_Colonists>
-    <KeitetsuTweaks_Section_Colonists_Desc>Stimmungsmali und Bedürfnisse.</KeitetsuTweaks_Section_Colonists_Desc>
+    <KeitetsuTweaks_Section_Colonists_Desc>Stimmungsmali, Bedürfnisse, Verwandtschaft, Zusammenbrüche, Gefangene und Steinbearbeitung.</KeitetsuTweaks_Section_Colonists_Desc>
     <KeitetsuTweaks_Section_Apparel>Kleidung</KeitetsuTweaks_Section_Apparel>
     <KeitetsuTweaks_Section_Apparel_Desc>Welche Haare und Kopfbedeckungen zu sehen sind und was sich zusammen tragen lässt.</KeitetsuTweaks_Section_Apparel_Desc>
     <KeitetsuTweaks_Section_PlantsAndTrees>Pflanzen und Bäume</KeitetsuTweaks_Section_PlantsAndTrees>
     <KeitetsuTweaks_Section_PlantsAndTrees_Desc>Wie Felder aussehen.</KeitetsuTweaks_Section_PlantsAndTrees_Desc>
     <KeitetsuTweaks_Section_StorytellerAndQuests>Erzähler und Quests</KeitetsuTweaks_Section_StorytellerAndQuests>
-    <KeitetsuTweaks_Section_StorytellerAndQuests_Desc>Randys freundliche Ereignisse und die Belohnungen von Quests.</KeitetsuTweaks_Section_StorytellerAndQuests_Desc>
+    <KeitetsuTweaks_Section_StorytellerAndQuests_Desc>Randys freundliche Ereignisse, Quest-Belohnungen, Insektenplagen, Händler-Hinweise, Koloniegröße und Überfallstrategien.</KeitetsuTweaks_Section_StorytellerAndQuests_Desc>
     <KeitetsuTweaks_Section_Royalty>Royalty</KeitetsuTweaks_Section_Royalty>
-    <KeitetsuTweaks_Section_Royalty_Desc>Gunlinks, Animagras, Meditation und Animabäume.</KeitetsuTweaks_Section_Royalty_Desc>
+    <KeitetsuTweaks_Section_Royalty_Desc>Gunlinks, Animagras, Meditation, Animabäume und königliche Kleidung.</KeitetsuTweaks_Section_Royalty_Desc>
     <KeitetsuTweaks_Section_Ideology>Ideology</KeitetsuTweaks_Section_Ideology>
-    <KeitetsuTweaks_Section_Ideology_Desc>Rollen, Spezialisten und Gauralanbäume.</KeitetsuTweaks_Section_Ideology_Desc>
+    <KeitetsuTweaks_Section_Ideology_Desc>Rollen, Spezialisten, Gauralanbäume, Gebäude und Kleidung der Ideologie, Glaubensgrundlagen, Styling und Sklaven.</KeitetsuTweaks_Section_Ideology_Desc>
     <KeitetsuTweaks_Section_Biotech>Biotech</KeitetsuTweaks_Section_Biotech>
     <KeitetsuTweaks_Section_Biotech_Desc>Genbanken und Poluxbäume.</KeitetsuTweaks_Section_Biotech_Desc>
     <KeitetsuTweaks_Section_Anomaly>Anomaly</KeitetsuTweaks_Section_Anomaly>
     <KeitetsuTweaks_Section_Anomaly_Desc>Monolith und Obelisken, Heroldbäume und Anomalie-Schmutz.</KeitetsuTweaks_Section_Anomaly_Desc>
     <KeitetsuTweaks_Section_Odyssey>Odyssey</KeitetsuTweaks_Section_Odyssey>
-    <KeitetsuTweaks_Section_Odyssey_Desc>Archebäume.</KeitetsuTweaks_Section_Odyssey_Desc>
+    <KeitetsuTweaks_Section_Odyssey_Desc>Archebäume und Gravanker.</KeitetsuTweaks_Section_Odyssey_Desc>
 
     <!-- Items and food -->
     <KeitetsuTweaks_stackableChunks>Stapelbare Brocken</KeitetsuTweaks_stackableChunks>
@@ -52,6 +54,12 @@
     <KeitetsuTweaks_tableSearchRadius_Desc>Kolonisten gehen weiter, um für ihre Mahlzeit einen Tisch zu finden.</KeitetsuTweaks_tableSearchRadius_Desc>
     <KeitetsuTweaks_tableSearchRadiusValue>Suchradius: {0} Felder</KeitetsuTweaks_tableSearchRadiusValue>
     <KeitetsuTweaks_tableSearchRadiusValue_Desc>Wie weit Kolonisten nach einem Tisch suchen. Im Grundspiel sind es bei den meisten Nahrungsmitteln 32 Felder.</KeitetsuTweaks_tableSearchRadiusValue_Desc>
+    <KeitetsuTweaks_hayDoesntNeedCooling>Heu muss nicht gekühlt werden</KeitetsuTweaks_hayDoesntNeedCooling>
+    <KeitetsuTweaks_hayDoesntNeedCooling_Desc>Heu verdirbt nicht mehr. Draußen ohne Dach zerfällt es weiterhin, aber langsam.</KeitetsuTweaks_hayDoesntNeedCooling_Desc>
+    <KeitetsuTweaks_prettyPreciousMetals>Schöne Edelmetalle</KeitetsuTweaks_prettyPreciousMetals>
+    <KeitetsuTweaks_prettyPreciousMetals_Desc>Herumliegendes Gold und Silber hat eine Attraktivität von 4 statt -4. Dinge aus Gold und Silber bleiben unverändert.</KeitetsuTweaks_prettyPreciousMetals_Desc>
+    <KeitetsuTweaks_strongerSteel>Stärkerer Stahl</KeitetsuTweaks_strongerSteel>
+    <KeitetsuTweaks_strongerSteel_Desc>Dinge aus Stahl haben doppelt so viele Trefferpunkte.</KeitetsuTweaks_strongerSteel_Desc>
 
     <!-- Buildings -->
     <KeitetsuTweaks_noDefaultStorageSettings>Keine Standard-Lagereinstellungen</KeitetsuTweaks_noDefaultStorageSettings>
@@ -70,6 +78,52 @@
     <KeitetsuTweaks_geneBankCapacity_Desc>Im Grundspiel sind es 4.</KeitetsuTweaks_geneBankCapacity_Desc>
     <KeitetsuTweaks_movableAnomalies>Bewegliche Anomalien</KeitetsuTweaks_movableAnomalies>
     <KeitetsuTweaks_movableAnomalies_Desc>Der Monolith der Leere und die verzerrten Obelisken lassen sich in Besitz nehmen, demontieren, woanders wieder aufbauen und auf einem Gravschiff mitnehmen.</KeitetsuTweaks_movableAnomalies_Desc>
+    <KeitetsuTweaks_fullDeconstructReturn>Voller Ertrag beim Abreißen</KeitetsuTweaks_fullDeconstructReturn>
+    <KeitetsuTweaks_fullDeconstructReturn_Desc>Ein abgerissenes Gebäude oder ein abgerissener Boden gibt alle Baukosten zurück statt der Hälfte. So kostet das Versetzen von Gebäuden, die sich nicht demontieren lassen, nichts.</KeitetsuTweaks_fullDeconstructReturn_Desc>
+    <KeitetsuTweaks_noBreakdowns>Keine Defekte</KeitetsuTweaks_noBreakdowns>
+    <KeitetsuTweaks_noBreakdowns_Desc>Gebäude gehen nicht mehr kaputt und brauchen keine Bauteile zur Reparatur. Bereits defekte Gebäude bleiben defekt, bis sie repariert sind.</KeitetsuTweaks_noBreakdowns_Desc>
+    <KeitetsuTweaks_minifiableCryptosleepCaskets>Bewegliche Kryptoschlafkapseln</KeitetsuTweaks_minifiableCryptosleepCaskets>
+    <KeitetsuTweaks_minifiableCryptosleepCaskets_Desc>Kryptoschlafkapseln, auch antike, lassen sich demontieren und versetzen. Eine belegte Kapsel behält ihren Insassen.</KeitetsuTweaks_minifiableCryptosleepCaskets_Desc>
+    <KeitetsuTweaks_lagFreeLamps>Fackeln brennen ewig</KeitetsuTweaks_lagFreeLamps>
+    <KeitetsuTweaks_lagFreeLamps_Desc>Fackeln, Wandfackeln und Dunkelfackeln brauchen kein Holz mehr. Das spart auch etwas Leistung. Feuerschalen und Lagerfeuer brauchen weiter Brennstoff.</KeitetsuTweaks_lagFreeLamps_Desc>
+    <KeitetsuTweaks_ancientDeconstruction>Abreißbare antike Ruinen</KeitetsuTweaks_ancientDeconstruction>
+    <KeitetsuTweaks_ancientDeconstruction_Desc>Antike Wracks und Ruinen (Autos, Kampfläufer-Überreste, Rohrleitungen ...) lassen sich abreißen, statt sie nur angreifen zu können. Sie geben Stahlschrott zurück.</KeitetsuTweaks_ancientDeconstruction_Desc>
+    <KeitetsuTweaks_ancientDeconstructionMaterials>Nützliche Materialien zurückgeben</KeitetsuTweaks_ancientDeconstructionMaterials>
+    <KeitetsuTweaks_ancientDeconstructionMaterials_Desc>Antike Ruinen geben je nach Größe Stahl und Bauteile zurück statt Stahlschrott.</KeitetsuTweaks_ancientDeconstructionMaterials_Desc>
+    <KeitetsuTweaks_unlockedIdeologyBuildings>Freigeschaltete Gebäude der Ideologie</KeitetsuTweaks_unlockedIdeologyBuildings>
+    <KeitetsuTweaks_unlockedIdeologyBuildings_Desc>Gebäude, Böden und Kleidung, die eine Glaubensgrundlage oder ein Gebot brauchen (Altäre, Ideogramme, Plattenbetten, Schlafbeschleuniger, Augenbinden, Böden der Ideologie ...), kann jede Kolonie bauen und herstellen.</KeitetsuTweaks_unlockedIdeologyBuildings_Desc>
+    <KeitetsuTweaks_cheapGravAnchors>Günstige Gravanker</KeitetsuTweaks_cheapGravAnchors>
+    <KeitetsuTweaks_cheapGravAnchors_Desc>Ein Gravanker kostet 100 Stahl statt Plastahl, Gravlitplatten und Hightech-Bauteilen.</KeitetsuTweaks_cheapGravAnchors_Desc>
+
+    <!-- Forschung -->
+    <KeitetsuTweaks_techTraversal>Technologischer Aufstieg</KeitetsuTweaks_techTraversal>
+    <KeitetsuTweaks_techTraversal_Desc>Die Technologiestufe deiner Kolonie wächst mit deiner Forschung: Sobald genug Forschung ihrer aktuellen Stufe erledigt ist, steigt sie eine Stufe auf. Forschung über deiner Stufe kostet mehr, wie im Grundspiel.</KeitetsuTweaks_techTraversal_Desc>
+    <KeitetsuTweaks_techTraversalAlwaysLowest>Auf der niedrigsten Stufe beginnen</KeitetsuTweaks_techTraversalAlwaysLowest>
+    <KeitetsuTweaks_techTraversalAlwaysLowest_Desc>Die Technologiestufe beginnt bei der niedrigsten Stufe unten statt bei der deines Szenarios. Eine abgestürzte Kolonie startet dann neolithisch und arbeitet sich hoch.</KeitetsuTweaks_techTraversalAlwaysLowest_Desc>
+    <KeitetsuTweaks_techTraversalLowestLevel>Niedrigste Technologiestufe: {0}</KeitetsuTweaks_techTraversalLowestLevel>
+    <KeitetsuTweaks_techTraversalLowestLevel_Desc>Unter diese Stufe fällt die Technologiestufe nie. Im Grundspiel gibt es keine Forschung unter neolithisch.</KeitetsuTweaks_techTraversalLowestLevel_Desc>
+    <KeitetsuTweaks_techTraversalHighestLevel>Höchste Technologiestufe: {0}</KeitetsuTweaks_techTraversalHighestLevel>
+    <KeitetsuTweaks_techTraversalHighestLevel_Desc>Über diese Stufe steigt die Technologiestufe nie. Forschung darüber bleibt möglich, kostet aber immer mehr.</KeitetsuTweaks_techTraversalHighestLevel_Desc>
+    <KeitetsuTweaks_techTraversalPercentNeeded>Forschung zum Aufstieg: {0}</KeitetsuTweaks_techTraversalPercentNeeded>
+    <KeitetsuTweaks_techTraversalPercentNeeded_Desc>Wie viel der Forschung deiner aktuellen Technologiestufe erledigt sein muss, bevor du aufsteigst.</KeitetsuTweaks_techTraversalPercentNeeded_Desc>
+    <KeitetsuTweaks_techTraversalCostIncrease>Mehrkosten pro Stufe über dir: {0}</KeitetsuTweaks_techTraversalCostIncrease>
+    <KeitetsuTweaks_techTraversalCostIncrease_Desc>Forschung über deiner Technologiestufe kostet pro Stufe so viel mehr. Im Grundspiel sind es 50 %, gezählt höchstens ab industriell; hier zählt jede Stufe.</KeitetsuTweaks_techTraversalCostIncrease_Desc>
+    <KeitetsuTweaks_techTraversalCostDecrease>Rabatt pro Stufe unter dir: {0}</KeitetsuTweaks_techTraversalCostDecrease>
+    <KeitetsuTweaks_techTraversalCostDecrease_Desc>Forschung unter deiner Technologiestufe kostet pro Stufe so viel weniger, höchstens 95 %. Im Grundspiel gibt es keinen Rabatt.</KeitetsuTweaks_techTraversalCostDecrease_Desc>
+    <KeitetsuTweaks_techTraversalShowCounter>Technologiestufe im Forschungsfenster zeigen</KeitetsuTweaks_techTraversalShowCounter>
+    <KeitetsuTweaks_techTraversalShowCounter_Desc>Das Forschungsfenster zeigt deine Technologiestufe und wie viel der Stufe des gewählten Projekts du abgeschlossen hast. Nur im Forschungsfenster des Grundspiels.</KeitetsuTweaks_techTraversalShowCounter_Desc>
+    <KeitetsuTweaks_techTraversalHideHigherTech>Forschung über deiner Stufe ausblenden</KeitetsuTweaks_techTraversalHideHigherTech>
+    <KeitetsuTweaks_techTraversalHideHigherTech_Desc>Das Forschungsfenster blendet Projekte über deiner Technologiestufe aus, bis du sie erreichst.</KeitetsuTweaks_techTraversalHideHigherTech_Desc>
+    <KeitetsuTweaks_techTraversalHideUnreachable>Noch nicht startbare Forschung ausblenden</KeitetsuTweaks_techTraversalHideUnreachable>
+    <KeitetsuTweaks_techTraversalHideUnreachable_Desc>Das Forschungsfenster blendet Projekte aus, deren Voraussetzungen noch nicht erforscht sind.</KeitetsuTweaks_techTraversalHideUnreachable_Desc>
+    <KeitetsuTweaks_techTraversalIgnoreTechprints>Forschung mit Techplänen nicht zählen</KeitetsuTweaks_techTraversalIgnoreTechprints>
+    <KeitetsuTweaks_techTraversalIgnoreTechprints_Desc>Forschung, die Techpläne braucht, zählt nicht für die Technologiestufe. So musst du für den Aufstieg nicht auf Techpläne warten.</KeitetsuTweaks_techTraversalIgnoreTechprints_Desc>
+    <KeitetsuTweaks_techTraversalOnlyOfficial>Nur Forschung aus Grundspiel und DLCs zählen</KeitetsuTweaks_techTraversalOnlyOfficial>
+    <KeitetsuTweaks_techTraversalOnlyOfficial_Desc>Forschung aus Mods zählt nicht für die Technologiestufe.</KeitetsuTweaks_techTraversalOnlyOfficial_Desc>
+    <KeitetsuTweaks_techTraversalExcludedMods>Mods, deren Forschung zählt:</KeitetsuTweaks_techTraversalExcludedMods>
+    <KeitetsuTweaks_techTraversalExcludedMods_Desc>Nimm den Haken bei einer Mod weg, damit ihre Forschung nicht für die Technologiestufe zählt.</KeitetsuTweaks_techTraversalExcludedMods_Desc>
+    <KeitetsuTweaks_techTraversalNoResearchMods>Keine aktive Mod fügt Forschung hinzu.</KeitetsuTweaks_techTraversalNoResearchMods>
+    <KeitetsuTweaks_TechTraversalCounter>Deine Technologiestufe: {0}. Abgeschlossene Forschung der Stufe {1}: {2} von {3} ({4} nötig zum Aufstieg).</KeitetsuTweaks_TechTraversalCounter>
 
     <!-- Rooms and filth -->
     <KeitetsuTweaks_roomStatThresholds>Schwellen für Raumwerte: {0}</KeitetsuTweaks_roomStatThresholds>
@@ -90,6 +144,28 @@
     <KeitetsuTweaks_allRolesAreCapable_Desc>Rollen einer Ideologie hindern ihre Träger nicht mehr an anderen Arbeiten, und Fernkampf- und Nahkampfspezialisten dürfen jede Waffe benutzen.</KeitetsuTweaks_allRolesAreCapable_Desc>
     <KeitetsuTweaks_artistsAreProductionSpecialists>Künstler als Produktionsspezialisten</KeitetsuTweaks_artistsAreProductionSpecialists>
     <KeitetsuTweaks_artistsAreProductionSpecialists_Desc>Auch eine Kunst-Fertigkeit von 6 qualifiziert für die Rolle des Produktionsspezialisten.</KeitetsuTweaks_artistsAreProductionSpecialists_Desc>
+    <KeitetsuTweaks_dontGenerateRelations>Keine zufällige Verwandtschaft</KeitetsuTweaks_dontGenerateRelations>
+    <KeitetsuTweaks_dontGenerateRelations_Desc>Neue Personen bekommen keine zufälligen Verwandten oder anderen Beziehungen mehr zu bestehenden Personen. Beziehungen aus anderen Quellen, etwa durch Geburten, bleiben unberührt.</KeitetsuTweaks_dontGenerateRelations_Desc>
+    <KeitetsuTweaks_dontPackFood>Kein Essen einpacken</KeitetsuTweaks_dontPackFood>
+    <KeitetsuTweaks_dontPackFood_Desc>Kolonisten stecken keine Mahlzeiten mehr ins Inventar, um sie mitzunehmen.</KeitetsuTweaks_dontPackFood_Desc>
+    <KeitetsuTweaks_insultingSpreeNerf>Mildere Beleidigungstouren</KeitetsuTweaks_insultingSpreeNerf>
+    <KeitetsuTweaks_insultingSpreeNerf_Desc>Beleidigungstouren zählen als schwere statt leichte Zusammenbrüche und kommen so erst bei schlechterer Stimmung vor. Unter den schweren Zusammenbrüchen sind sie außerdem seltener und enden früher (nach 1 bis 8 Stunden statt 10 bis 18).</KeitetsuTweaks_insultingSpreeNerf_Desc>
+    <KeitetsuTweaks_lowerPrisonerExpectations>Niedrigere Erwartungen von Gefangenen</KeitetsuTweaks_lowerPrisonerExpectations>
+    <KeitetsuTweaks_lowerPrisonerExpectations_Desc>Gefangene haben höchstens niedrige Erwartungen, egal wie reich deine Kolonie ist.</KeitetsuTweaks_lowerPrisonerExpectations_Desc>
+    <KeitetsuTweaks_skilledStonecutting>Geschickte Steinbearbeitung</KeitetsuTweaks_skilledStonecutting>
+    <KeitetsuTweaks_skilledStonecutting_Desc>Steinblöcke zu schneiden trainiert Handwerk, und geschickte Handwerker schneiden schneller.</KeitetsuTweaks_skilledStonecutting_Desc>
+    <KeitetsuTweaks_noBackstoryLimits>Keine Hintergrund-Grenzen beim Meditieren</KeitetsuTweaks_noBackstoryLimits>
+    <KeitetsuTweaks_noBackstoryLimits_Desc>Jede Person kann die Meditationsfokustypen natürlich und künstlerisch nutzen, egal welche Hintergrundgeschichte sie hat.</KeitetsuTweaks_noBackstoryLimits_Desc>
+    <KeitetsuTweaks_waitThisIsBetter>Höhere königliche Kleidung reicht für niedrigere Titel</KeitetsuTweaks_waitThisIsBetter>
+    <KeitetsuTweaks_waitThisIsBetter_Desc>Königliche Kleidung, die ein Titel verlangt, genügt auch jedem niedrigeren Titel. Die Kleidung eines Barons reicht also auch einem Ritter. Wirkt auch bei Kleidung aus Mods, die die Tags des Grundspiels nutzt.</KeitetsuTweaks_waitThisIsBetter_Desc>
+    <KeitetsuTweaks_noMemeLimit>Keine Grenze für Glaubensgrundlagen</KeitetsuTweaks_noMemeLimit>
+    <KeitetsuTweaks_noMemeLimit_Desc>Ideologien können beliebig viele Glaubensgrundlagen haben statt höchstens vier. Fließende Ideologien behalten ihre Grenzen.</KeitetsuTweaks_noMemeLimit_Desc>
+    <KeitetsuTweaks_youLookFine>Du siehst gut aus!</KeitetsuTweaks_youLookFine>
+    <KeitetsuTweaks_youLookFine_Desc>Kolonisten gehen nicht mehr von selbst zur Styling-Station, um ihr Aussehen zu ändern. Schicken kannst du sie weiterhin.</KeitetsuTweaks_youLookFine_Desc>
+    <KeitetsuTweaks_properSuppression>Wirksame Unterdrückung</KeitetsuTweaks_properSuppression>
+    <KeitetsuTweaks_properSuppression_Desc>Sklaven, deren Unterdrückung die Schwelle unten erreicht, beginnen keinen Sklavenaufstand und schließen sich keinem an.</KeitetsuTweaks_properSuppression_Desc>
+    <KeitetsuTweaks_suppressionThreshold>Unterdrückungsschwelle: {0}</KeitetsuTweaks_suppressionThreshold>
+    <KeitetsuTweaks_suppressionThreshold_Desc>Ab dieser Unterdrückung gilt ein Sklave als unterdrückt.</KeitetsuTweaks_suppressionThreshold_Desc>
 
     <!-- Apparel -->
     <KeitetsuTweaks_renderHairOverClothing>Haare über der Kleidung zeichnen</KeitetsuTweaks_renderHairOverClothing>
@@ -98,6 +174,10 @@
     <KeitetsuTweaks_wearMasksWithHats_Desc>Masken (Gasmaske, Kriegsmaske, Stoffmaske …) lassen sich zusammen mit einem Hut oder Helm tragen.</KeitetsuTweaks_wearMasksWithHats_Desc>
     <KeitetsuTweaks_gunlinksGiveMortarAccuracy>Gunlinks verbessern die Mörsergenauigkeit</KeitetsuTweaks_gunlinksGiveMortarAccuracy>
     <KeitetsuTweaks_gunlinksGiveMortarAccuracy_Desc>Ein Gunlink lässt auch Mörsergeschosse 7,5 % näher am Ziel einschlagen.</KeitetsuTweaks_gunlinksGiveMortarAccuracy_Desc>
+    <KeitetsuTweaks_disableDesiredApparel>Keine gewünschte Kleidung</KeitetsuTweaks_disableDesiredApparel>
+    <KeitetsuTweaks_disableDesiredApparel_Desc>Neue Ideologien bekommen von ihren Glaubensgrundlagen keine zufällige gewünschte Kleidung mehr, also Kleidung, die ihre Anhänger tragen wollen.</KeitetsuTweaks_disableDesiredApparel_Desc>
+    <KeitetsuTweaks_slaveStrapsForNudists>Sklavenkörpergurte für Nudisten</KeitetsuTweaks_slaveStrapsForNudists>
+    <KeitetsuTweaks_slaveStrapsForNudists_Desc>Sklavenkörpergurte zählen nicht als Kleidung, Nudisten bleiben damit also zufrieden.</KeitetsuTweaks_slaveStrapsForNudists_Desc>
 
     <!-- Plants and trees -->
     <KeitetsuTweaks_tidyCropTextures>Ordentliche Felder</KeitetsuTweaks_tidyCropTextures>
@@ -126,4 +206,45 @@
     <KeitetsuTweaks_randyFixes_Desc>Randy Random schickt auch regelmäßig Handelskarawanen, Besucher, Reisende und Orbitalhändler, wie Cassandra und Phoebe.</KeitetsuTweaks_randyFixes_Desc>
     <KeitetsuTweaks_betterQuestRewards>Abwechslungsreichere Questbelohnungen</KeitetsuTweaks_betterQuestRewards>
     <KeitetsuTweaks_betterQuestRewards_Desc>Große Gegenstandsbelohnungen können auch Teufelsgarn, Hypergewebe, Syngarn, Jade, gutes Leder oder Wolle oder Obsidian (Odyssey) sein, nicht nur Gold, Plastahl und Uran.</KeitetsuTweaks_betterQuestRewards_Desc>
+    <KeitetsuTweaks_incidentPawnStats>Angebotene Personen zeigen</KeitetsuTweaks_incidentPawnStats>
+    <KeitetsuTweaks_incidentPawnStats_Desc>Quests, die eine Person anbieten (Flüchtlinge, Gefangene, die sich anschließen wollen ...), zeigen deren Details. So weißt du, wen du bekommst.</KeitetsuTweaks_incidentPawnStats_Desc>
+    <KeitetsuTweaks_infestationBlockingFloors>Böden gegen Insektenplagen</KeitetsuTweaks_infestationBlockingFloors>
+    <KeitetsuTweaks_infestationBlockingFloors_Desc>Insektenplagen beginnen nicht auf Böden aus Stein oder Metall (Fliesen, Steinplatten, Fliesen aus Stahl, Beton ...). Insektenkolonien aus einer Insektenplage in der Nähe können sich trotzdem darauf ausbreiten.</KeitetsuTweaks_infestationBlockingFloors_Desc>
+    <KeitetsuTweaks_orbitalTraderAlert>Hinweis auf Orbitalhändler</KeitetsuTweaks_orbitalTraderAlert>
+    <KeitetsuTweaks_orbitalTraderAlert_Desc>Ein Hinweis erscheint, solange ein Orbitalhändler in Reichweite einer Karte mit betriebsbereiter Funkanlage ist.</KeitetsuTweaks_orbitalTraderAlert_Desc>
+    <KeitetsuTweaks_traderPawnAlert>Hinweis auf Händler</KeitetsuTweaks_traderPawnAlert>
+    <KeitetsuTweaks_traderPawnAlert_Desc>Ein Hinweis erscheint, solange ein Händler, mit dem du handeln kannst, auf einer deiner Karten ist. Ein Klick darauf springt zum Händler.</KeitetsuTweaks_traderPawnAlert_Desc>
+    <KeitetsuTweaks_dynamicPopulation>Koloniegröße</KeitetsuTweaks_dynamicPopulation>
+    <KeitetsuTweaks_dynamicPopulation_Desc>Legt fest, welche Koloniegröße der Erzähler anstrebt, für jeden Erzähler. Je größer die Werte, desto öfter kommen neue Leute dazu, bevor der Erzähler bremst. Gefangene, Sklaven und Kinder zählen nur teilweise.</KeitetsuTweaks_dynamicPopulation_Desc>
+    <KeitetsuTweaks_populationCriticallyLow>Kritisch niedrig: {0}</KeitetsuTweaks_populationCriticallyLow>
+    <KeitetsuTweaks_populationCriticallyLow_Desc>Bis zu dieser Größe kommen so oft wie möglich neue Leute dazu. Im Grundspiel: 0.</KeitetsuTweaks_populationCriticallyLow_Desc>
+    <KeitetsuTweaks_populationLow>Niedrig: {0}</KeitetsuTweaks_populationLow>
+    <KeitetsuTweaks_populationLow_Desc>Im Grundspiel: 1.</KeitetsuTweaks_populationLow_Desc>
+    <KeitetsuTweaks_populationTypical>Typisch: {0}</KeitetsuTweaks_populationTypical>
+    <KeitetsuTweaks_populationTypical_Desc>Im Grundspiel: 4.</KeitetsuTweaks_populationTypical_Desc>
+    <KeitetsuTweaks_populationHigh>Hoch: {0}</KeitetsuTweaks_populationHigh>
+    <KeitetsuTweaks_populationHigh_Desc>Im Grundspiel: 7.</KeitetsuTweaks_populationHigh_Desc>
+    <KeitetsuTweaks_populationCriticallyHigh>Kritisch hoch: {0}</KeitetsuTweaks_populationCriticallyHigh>
+    <KeitetsuTweaks_populationCriticallyHigh_Desc>Ab dieser Größe schickt der Erzähler keine neuen Leute mehr. Im Grundspiel: 11.</KeitetsuTweaks_populationCriticallyHigh_Desc>
+    <KeitetsuTweaks_populationMaximum>Maximum: {0}</KeitetsuTweaks_populationMaximum>
+    <KeitetsuTweaks_populationMaximum_Desc>Bei dieser Größe arbeitet der Erzähler am stärksten gegen weiteres Wachstum. Im Grundspiel: 20.</KeitetsuTweaks_populationMaximum_Desc>
+    <KeitetsuTweaks_raidStrategies>Überfallstrategien</KeitetsuTweaks_raidStrategies>
+    <KeitetsuTweaks_raidStrategies_Desc>Wähle, welche Strategien Angreifer nutzen dürfen. Eine Fraktion, die nur abgeschaltete Strategien nutzen könnte, überfällt dich nicht.</KeitetsuTweaks_raidStrategies_Desc>
+    <KeitetsuTweaks_raidStrategyList_Desc>Angehakte Strategien sind erlaubt. Wie Angreifer ankommen (zu Fuß, in Landekapseln ...), ändert sich nicht.</KeitetsuTweaks_raidStrategyList_Desc>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttack>Sofort angreifen</KeitetsuTweaks_RaidStrategy_ImmediateAttack>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttackSmart>Sofort angreifen, Geschütztürmen und Fallen ausweichen</KeitetsuTweaks_RaidStrategy_ImmediateAttackSmart>
+    <KeitetsuTweaks_RaidStrategy_StageThenAttack>Sammeln, dann angreifen</KeitetsuTweaks_RaidStrategy_StageThenAttack>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttackSappers>Pioniere (graben sich durch Wände und Berge)</KeitetsuTweaks_RaidStrategy_ImmediateAttackSappers>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttackBreaching>Durchbrecher (brechen durch Wände)</KeitetsuTweaks_RaidStrategy_ImmediateAttackBreaching>
+    <KeitetsuTweaks_RaidStrategy_ImmediateAttackBreachingSmart>Durchbrecher, Geschütztürmen und Fallen ausweichen</KeitetsuTweaks_RaidStrategy_ImmediateAttackBreachingSmart>
+    <KeitetsuTweaks_RaidStrategy_Siege>Belagerung</KeitetsuTweaks_RaidStrategy_Siege>
+    <KeitetsuTweaks_RaidStrategy_EmergeFromWater>Aus dem Wasser auftauchen</KeitetsuTweaks_RaidStrategy_EmergeFromWater>
+    <KeitetsuTweaks_RaidStrategy_ShamblerAssault>Schlurfer-Angriff</KeitetsuTweaks_RaidStrategy_ShamblerAssault>
+    <KeitetsuTweaks_RaidStrategy_PsychicRitualSiege>Psyritualbelagerung</KeitetsuTweaks_RaidStrategy_PsychicRitualSiege>
+
+    <!-- Hinweise -->
+    <KeitetsuTweaks_OrbitalTraderAlert>Orbitalhändler</KeitetsuTweaks_OrbitalTraderAlert>
+    <KeitetsuTweaks_OrbitalTraderAlert_Desc>Ein Orbitalhändler ist in Reichweite. Handle über eine Funkanlage, bevor er weiterzieht:</KeitetsuTweaks_OrbitalTraderAlert_Desc>
+    <KeitetsuTweaks_TraderPawnAlert>Händler auf der Karte</KeitetsuTweaks_TraderPawnAlert>
+    <KeitetsuTweaks_TraderPawnAlert_Desc>Ein Händler, mit dem du handeln kannst, ist auf deiner Karte:</KeitetsuTweaks_TraderPawnAlert_Desc>
 </LanguageData>

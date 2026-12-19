@@ -55,4 +55,48 @@
         </operations>
     </Operation>
 
+    <!-- Hay doesn't need cooling: hay no longer rots; left outside it still deteriorates, but
+         slowly. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>hayDoesntNeedCooling</setting>
+        <operations>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[defName="Hay"]/comps/li[@Class="CompProperties_Rottable"]</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="Hay"]/statBases</xpath>
+                <value>
+                    <DeteriorationRate>0.25</DeteriorationRate>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Pretty precious metals: gold and silver lying around are pretty (beauty 4) instead of
+         ugly like other resources (-4). Their beauty as a material stays the same. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>prettyPreciousMetals</setting>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="Gold" or defName="Silver"]/statBases</xpath>
+                <value>
+                    <Beauty>4</Beauty>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Stronger steel: things made of steel have twice the hit points. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>strongerSteel</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="Steel"]/stuffProps/statFactors/MaxHitPoints</xpath>
+                <value>
+                    <MaxHitPoints>2</MaxHitPoints>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
 </Patch>

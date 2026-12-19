@@ -141,4 +141,18 @@
         </operations>
     </Operation>
 
+    <!-- Incident pawn stats: quests and events that offer a pawn (refugees, prisoners willing to
+         join, deserters ...) show their details, so you know who you would get. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>incidentPawnStats</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/QuestScriptDef//rewardDetailsHidden</xpath>
+                <value>
+                    <rewardDetailsHidden>false</rewardDetailsHidden>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
 </Patch>

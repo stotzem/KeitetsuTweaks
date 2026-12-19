@@ -136,4 +136,94 @@
         </operations>
     </Operation>
 
+    <!-- Minifiable cryptosleep caskets: caskets, including ancient ones, can be uninstalled and
+         moved. An occupied casket keeps its occupant while packed. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>minifiableCryptosleepCaskets</setting>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="CryptosleepCasket" or defName="AncientCryptosleepCasket"]</xpath>
+                <value>
+                    <minifiedDef>MinifiedThing</minifiedDef>
+                    <thingCategories>
+                        <li>BuildingsMisc</li>
+                    </thingCategories>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName="CryptosleepCasket" or defName="AncientCryptosleepCasket"]/statBases</xpath>
+                <value>
+                    <Mass>30</Mass>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Lag-free torches: torch lamps, wall torches and darktorches burn forever, so they no
+         longer need wood and don't tick their fuel. Braziers keep their fuel: the game refuels
+         them in generated throne rooms and would fail without it. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>lagFreeLamps</setting>
+        <operations>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[@Name="TorchBase" or defName="TorchWallLamp" or defName="Darktorch" or defName="DarktorchFungus"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Ancient deconstruction: wrecks and ruins (rusted cars, warwalker remains, pipelines ...)
+         can be deconstructed instead of only being attacked. Without the override they inherit
+         alwaysDeconstructible from AncientBuildingBase. The marker extension lets
+         Source/Tweaks/AncientDeconstruction.cs give them something to return. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>ancientDeconstruction</setting>
+        <operations>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef[@Name="NonDeconstructibleAncientBuildingBase"]/building/*[self::deconstructible or self::displayAttackToDestroyOnInspectPane or self::alwaysDeconstructible]</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[@Name="NonDeconstructibleAncientBuildingBase"]</xpath>
+                <value>
+                    <modExtensions>
+                        <li Class="KeitetsuTweaks.Tweaks.AncientRuin" />
+                    </modExtensions>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Unlocked Ideology buildings: buildings, floors and apparel that need a meme or precept
+         (altars, ideograms, slab beds, sleep accelerators, ideoligion floors ...) can be built and
+         made by any colony. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>unlockedIdeologyBuildings</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationReplace">
+                <xpath>/Defs/*[@Name="IdeoBuildingBase" or @Name="RitualSeatBase" or @Name="BuildingFloorCoveringBase" or @Name="IdeoStoneTileBase" or @Name="IdeoCarpetBase" or @Name="IdeoCarpetTemplateBase" or defName="SleepAccelerator" or defName="NeuralSupercharger" or defName="Autobong" or defName="SlabBed" or defName="SlabDoubleBed" or defName="Plates_Spikecore" or defName="Boards_Totemic" or defName="Tile_Transhumanist" or defName="FungalGravel"]/canGenerateDefaultDesignator</xpath>
+                <value>
+                    <canGenerateDefaultDesignator>true</canGenerateDefaultDesignator>
+                </value>
+            </li>
+            <li MayRequire="Ludeon.RimWorld.Ideology" Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef/recipeMaker/memePrerequisitesAny</xpath>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Cheap grav anchors: a grav anchor costs 100 steel instead of plasteel, gravlite panels
+         and spacer components. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>cheapGravAnchors</setting>
+        <operations>
+            <li MayRequire="Ludeon.RimWorld.Odyssey" Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName="GravAnchor"]/costList</xpath>
+                <value>
+                    <costList>
+                        <Steel>100</Steel>
+                    </costList>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
 </Patch>
