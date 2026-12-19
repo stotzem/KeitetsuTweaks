@@ -2,21 +2,42 @@
 <LanguageData>
     <KeitetsuTweaks_SettingsCategory>Keitetsu's Tweaks</KeitetsuTweaks_SettingsCategory>
     <KeitetsuTweaks_ResetAll>Alles zurücksetzen</KeitetsuTweaks_ResetAll>
-    <KeitetsuTweaks_RestartNote>Mit * markierte Optionen wirken erst nach einem Neustart des Spiels. Fahr mit der Maus über eine Option, um Details zu sehen.</KeitetsuTweaks_RestartNote>
+    <KeitetsuTweaks_RestartNote>Mit * markierte Optionen wirken erst nach einem Neustart des Spiels.</KeitetsuTweaks_RestartNote>
     <KeitetsuTweaks_RestartNeeded>Starte das Spiel neu, damit deine Änderungen wirken.</KeitetsuTweaks_RestartNeeded>
 
+    <KeitetsuTweaks_Group_Colony>Kolonie</KeitetsuTweaks_Group_Colony>
+    <KeitetsuTweaks_Group_Colony_Desc>Tweaks für deine Basis: Gegenstände, Nahrung, Gebäude und Räume.</KeitetsuTweaks_Group_Colony_Desc>
+    <KeitetsuTweaks_Group_People>Bewohner</KeitetsuTweaks_Group_People>
+    <KeitetsuTweaks_Group_People_Desc>Tweaks für deine Kolonisten: Stimmung, Bedürfnisse und Kleidung.</KeitetsuTweaks_Group_People_Desc>
+    <KeitetsuTweaks_Group_World>Welt</KeitetsuTweaks_Group_World>
+    <KeitetsuTweaks_Group_World_Desc>Tweaks für Pflanzen, den Erzähler und Quests.</KeitetsuTweaks_Group_World_Desc>
+    <KeitetsuTweaks_Group_DLCs>DLCs</KeitetsuTweaks_Group_DLCs>
+    <KeitetsuTweaks_Group_DLCs_Desc>Tweaks für die DLCs. Nur aktive DLCs werden angezeigt.</KeitetsuTweaks_Group_DLCs_Desc>
+
     <KeitetsuTweaks_Section_ItemsAndFood>Gegenstände und Nahrung</KeitetsuTweaks_Section_ItemsAndFood>
+    <KeitetsuTweaks_Section_ItemsAndFood_Desc>Stapelbare Brocken, was als Mahlzeit gilt und wo Kolonisten nach einem Tisch suchen.</KeitetsuTweaks_Section_ItemsAndFood_Desc>
     <KeitetsuTweaks_Section_Buildings>Gebäude</KeitetsuTweaks_Section_Buildings>
+    <KeitetsuTweaks_Section_Buildings_Desc>Lagereinstellungen, Nachladen von Geschütztürmen, Reichweite angeschlossener Bauwerke und Schönheit von Böden.</KeitetsuTweaks_Section_Buildings_Desc>
     <KeitetsuTweaks_Section_RoomsAndFilth>Räume und Schmutz</KeitetsuTweaks_Section_RoomsAndFilth>
+    <KeitetsuTweaks_Section_RoomsAndFilth_Desc>Wie beeindruckend und geräumig Räume sein müssen, und Schmutz, der von selbst verschwindet.</KeitetsuTweaks_Section_RoomsAndFilth_Desc>
     <KeitetsuTweaks_Section_Colonists>Kolonisten</KeitetsuTweaks_Section_Colonists>
+    <KeitetsuTweaks_Section_Colonists_Desc>Stimmungsmali und Bedürfnisse.</KeitetsuTweaks_Section_Colonists_Desc>
     <KeitetsuTweaks_Section_Apparel>Kleidung</KeitetsuTweaks_Section_Apparel>
+    <KeitetsuTweaks_Section_Apparel_Desc>Welche Haare und Kopfbedeckungen zu sehen sind und was sich zusammen tragen lässt.</KeitetsuTweaks_Section_Apparel_Desc>
     <KeitetsuTweaks_Section_PlantsAndTrees>Pflanzen und Bäume</KeitetsuTweaks_Section_PlantsAndTrees>
+    <KeitetsuTweaks_Section_PlantsAndTrees_Desc>Wie Felder aussehen.</KeitetsuTweaks_Section_PlantsAndTrees_Desc>
     <KeitetsuTweaks_Section_StorytellerAndQuests>Erzähler und Quests</KeitetsuTweaks_Section_StorytellerAndQuests>
+    <KeitetsuTweaks_Section_StorytellerAndQuests_Desc>Randys freundliche Ereignisse und die Belohnungen von Quests.</KeitetsuTweaks_Section_StorytellerAndQuests_Desc>
     <KeitetsuTweaks_Section_Royalty>Royalty</KeitetsuTweaks_Section_Royalty>
+    <KeitetsuTweaks_Section_Royalty_Desc>Gunlinks, Animagras, Meditation und Animabäume.</KeitetsuTweaks_Section_Royalty_Desc>
     <KeitetsuTweaks_Section_Ideology>Ideology</KeitetsuTweaks_Section_Ideology>
+    <KeitetsuTweaks_Section_Ideology_Desc>Rollen, Spezialisten und Gauralanbäume.</KeitetsuTweaks_Section_Ideology_Desc>
     <KeitetsuTweaks_Section_Biotech>Biotech</KeitetsuTweaks_Section_Biotech>
+    <KeitetsuTweaks_Section_Biotech_Desc>Genbanken und Poluxbäume.</KeitetsuTweaks_Section_Biotech_Desc>
     <KeitetsuTweaks_Section_Anomaly>Anomaly</KeitetsuTweaks_Section_Anomaly>
+    <KeitetsuTweaks_Section_Anomaly_Desc>Monolith und Obelisken, Heroldbäume und Anomalie-Schmutz.</KeitetsuTweaks_Section_Anomaly_Desc>
     <KeitetsuTweaks_Section_Odyssey>Odyssey</KeitetsuTweaks_Section_Odyssey>
+    <KeitetsuTweaks_Section_Odyssey_Desc>Archebäume.</KeitetsuTweaks_Section_Odyssey_Desc>
 
     <!-- Items and food -->
     <KeitetsuTweaks_stackableChunks>Stapelbare Brocken</KeitetsuTweaks_stackableChunks>
@@ -28,7 +49,7 @@
     <KeitetsuTweaks_lessDesirableLongTermFood>Weniger begehrte Vorratsnahrung</KeitetsuTweaks_lessDesirableLongTermFood>
     <KeitetsuTweaks_lessDesirableLongTermFood_Desc>Kolonisten essen Überlebensrationen und Pemmikan nur, wenn nichts Besseres da ist. So bleiben sie für Karawanen auf Lager.</KeitetsuTweaks_lessDesirableLongTermFood_Desc>
     <KeitetsuTweaks_tableSearchRadius>Suchradius für Tische</KeitetsuTweaks_tableSearchRadius>
-    <KeitetsuTweaks_tableSearchRadius_Desc>Kolonisten gehen weiter, um für ihre Mahlzeit einen Tisch zu finden. Wirkt sofort.</KeitetsuTweaks_tableSearchRadius_Desc>
+    <KeitetsuTweaks_tableSearchRadius_Desc>Kolonisten gehen weiter, um für ihre Mahlzeit einen Tisch zu finden.</KeitetsuTweaks_tableSearchRadius_Desc>
     <KeitetsuTweaks_tableSearchRadiusValue>Suchradius: {0} Felder</KeitetsuTweaks_tableSearchRadiusValue>
     <KeitetsuTweaks_tableSearchRadiusValue_Desc>Wie weit Kolonisten nach einem Tisch suchen. Im Grundspiel sind es bei den meisten Nahrungsmitteln 32 Felder.</KeitetsuTweaks_tableSearchRadiusValue_Desc>
 
@@ -52,9 +73,9 @@
 
     <!-- Rooms and filth -->
     <KeitetsuTweaks_roomStatThresholds>Schwellen für Raumwerte: {0}</KeitetsuTweaks_roomStatThresholds>
-    <KeitetsuTweaks_roomStatThresholds_Desc>Skaliert den Eindruck, den Reichtum und die Attraktivität, die ein Raum für jede Stufe braucht („gut“, „sehr imposant“ …). Niedrigere Werte machen gute Räume leichter erreichbar. 100 % entspricht dem Grundspiel. Wirkt sofort.</KeitetsuTweaks_roomStatThresholds_Desc>
+    <KeitetsuTweaks_roomStatThresholds_Desc>Skaliert den Eindruck, den Reichtum und die Attraktivität, die ein Raum für jede Stufe braucht („gut“, „sehr imposant“ …). Niedrigere Werte machen gute Räume leichter erreichbar. 100 % entspricht dem Grundspiel.</KeitetsuTweaks_roomStatThresholds_Desc>
     <KeitetsuTweaks_roomSpaceThresholds>Schwellen für Freiraum: {0}</KeitetsuTweaks_roomSpaceThresholds>
-    <KeitetsuTweaks_roomSpaceThresholds_Desc>Skaliert den Freiraum, den ein Raum für jede Stufe braucht. 100 % entspricht dem Grundspiel. Wirkt sofort.</KeitetsuTweaks_roomSpaceThresholds_Desc>
+    <KeitetsuTweaks_roomSpaceThresholds_Desc>Skaliert den Freiraum, den ein Raum für jede Stufe braucht. 100 % entspricht dem Grundspiel.</KeitetsuTweaks_roomSpaceThresholds_Desc>
     <KeitetsuTweaks_filthVanishes>Schmutz verschwindet mit Regen und Zeit</KeitetsuTweaks_filthVanishes>
     <KeitetsuTweaks_filthVanishes_Desc>Regen wäscht jeden Schmutz weg, und Schmutz, der 15 Tage oder länger bliebe, verschwindet nach 14 bis 15 Tagen.</KeitetsuTweaks_filthVanishes_Desc>
     <KeitetsuTweaks_filthVanishesAnomaly>Schmutz verschwindet: auch graues Fleisch und Wiedergänger-Schmutz</KeitetsuTweaks_filthVanishesAnomaly>

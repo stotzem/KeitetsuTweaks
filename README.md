@@ -4,7 +4,8 @@ A RimWorld 1.7 mod that bundles small gameplay tweaks from many different mods i
 personal mod. Requires [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077).
 Every tweak is off by default and is switched on or adjusted under
 **Options → Mod settings → Keitetsu's Tweaks**. Options marked with * take
-effect after a restart, the others immediately. DLC sections only show up when the DLC is active.
+effect after a restart, the others immediately. The sections are grouped into tabs (Colony,
+People, World, DLCs); DLC sections only show up when the DLC is active.
 
 | Section | Tweaks |
 |---|---|
@@ -21,7 +22,7 @@ effect after a restart, the others immediately. DLC sections only show up when t
 | Anomaly | movable monolith and obelisks, replantable harbinger trees, rain washes away gray flesh and revenant filth |
 | Odyssey | replantable archean trees |
 
-The tooltips in the settings explain each tweak.
+The settings explain each tweak below its option.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854556883) ·
 [Source on Codeberg](https://codeberg.org/stotzem/KeitetsuTweaks)
@@ -54,7 +55,9 @@ There are three kinds of tweaks:
    `[RequiresRestart]` if an XML patch reads it. Saving and resetting work by reflection.
 2. Add the patch: an operation in `Patches/`, or a class under `Source/Tweaks/` (a live def
    change or a Harmony patch).
-3. Add its control to `Source/SettingsWindow.cs`.
+3. Add its control to its section's method in `Source/SettingsWindow.cs`; a new section also
+   needs an entry in `VisibleGroups()` and the strings `KeitetsuTweaks_Section_<key>` and
+   `KeitetsuTweaks_Section_<key>_Desc` (its description under the sub-tabs).
 4. Add `KeitetsuTweaks_<field>` and `KeitetsuTweaks_<field>_Desc` to `Languages/English/` and
    `Languages/German (Deutsch)/`.
 

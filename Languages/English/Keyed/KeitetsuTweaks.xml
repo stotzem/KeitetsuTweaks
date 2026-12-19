@@ -2,21 +2,42 @@
 <LanguageData>
     <KeitetsuTweaks_SettingsCategory>Keitetsu's Tweaks</KeitetsuTweaks_SettingsCategory>
     <KeitetsuTweaks_ResetAll>Reset all</KeitetsuTweaks_ResetAll>
-    <KeitetsuTweaks_RestartNote>Options marked with * take effect after restarting the game. Hover over an option for details.</KeitetsuTweaks_RestartNote>
+    <KeitetsuTweaks_RestartNote>Options marked with * take effect after restarting the game.</KeitetsuTweaks_RestartNote>
     <KeitetsuTweaks_RestartNeeded>Restart the game to apply your changes.</KeitetsuTweaks_RestartNeeded>
 
+    <KeitetsuTweaks_Group_Colony>Colony</KeitetsuTweaks_Group_Colony>
+    <KeitetsuTweaks_Group_Colony_Desc>Tweaks for your base: items, food, buildings and rooms.</KeitetsuTweaks_Group_Colony_Desc>
+    <KeitetsuTweaks_Group_People>People</KeitetsuTweaks_Group_People>
+    <KeitetsuTweaks_Group_People_Desc>Tweaks for your colonists: their mood, needs and apparel.</KeitetsuTweaks_Group_People_Desc>
+    <KeitetsuTweaks_Group_World>World</KeitetsuTweaks_Group_World>
+    <KeitetsuTweaks_Group_World_Desc>Tweaks for plants, the storyteller and quests.</KeitetsuTweaks_Group_World_Desc>
+    <KeitetsuTweaks_Group_DLCs>DLCs</KeitetsuTweaks_Group_DLCs>
+    <KeitetsuTweaks_Group_DLCs_Desc>Tweaks for the DLCs. Only active DLCs are shown.</KeitetsuTweaks_Group_DLCs_Desc>
+
     <KeitetsuTweaks_Section_ItemsAndFood>Items and food</KeitetsuTweaks_Section_ItemsAndFood>
+    <KeitetsuTweaks_Section_ItemsAndFood_Desc>Stacking chunks, which food counts as a meal, and where colonists look for a table.</KeitetsuTweaks_Section_ItemsAndFood_Desc>
     <KeitetsuTweaks_Section_Buildings>Buildings</KeitetsuTweaks_Section_Buildings>
+    <KeitetsuTweaks_Section_Buildings_Desc>Storage settings, turret refueling, facility range and floor beauty.</KeitetsuTweaks_Section_Buildings_Desc>
     <KeitetsuTweaks_Section_RoomsAndFilth>Rooms and filth</KeitetsuTweaks_Section_RoomsAndFilth>
+    <KeitetsuTweaks_Section_RoomsAndFilth_Desc>How impressive and spacious rooms have to be, and filth that cleans itself up.</KeitetsuTweaks_Section_RoomsAndFilth_Desc>
     <KeitetsuTweaks_Section_Colonists>Colonists</KeitetsuTweaks_Section_Colonists>
+    <KeitetsuTweaks_Section_Colonists_Desc>Mood penalties and needs.</KeitetsuTweaks_Section_Colonists_Desc>
     <KeitetsuTweaks_Section_Apparel>Apparel</KeitetsuTweaks_Section_Apparel>
+    <KeitetsuTweaks_Section_Apparel_Desc>Which hair and headgear show up, and what can be worn together.</KeitetsuTweaks_Section_Apparel_Desc>
     <KeitetsuTweaks_Section_PlantsAndTrees>Plants and trees</KeitetsuTweaks_Section_PlantsAndTrees>
+    <KeitetsuTweaks_Section_PlantsAndTrees_Desc>How crop fields look.</KeitetsuTweaks_Section_PlantsAndTrees_Desc>
     <KeitetsuTweaks_Section_StorytellerAndQuests>Storyteller and quests</KeitetsuTweaks_Section_StorytellerAndQuests>
+    <KeitetsuTweaks_Section_StorytellerAndQuests_Desc>Randy's friendly events and the rewards quests offer.</KeitetsuTweaks_Section_StorytellerAndQuests_Desc>
     <KeitetsuTweaks_Section_Royalty>Royalty</KeitetsuTweaks_Section_Royalty>
+    <KeitetsuTweaks_Section_Royalty_Desc>Gunlinks, anima grass, meditation and anima trees.</KeitetsuTweaks_Section_Royalty_Desc>
     <KeitetsuTweaks_Section_Ideology>Ideology</KeitetsuTweaks_Section_Ideology>
+    <KeitetsuTweaks_Section_Ideology_Desc>Roles, specialists and Gauranlen trees.</KeitetsuTweaks_Section_Ideology_Desc>
     <KeitetsuTweaks_Section_Biotech>Biotech</KeitetsuTweaks_Section_Biotech>
+    <KeitetsuTweaks_Section_Biotech_Desc>Gene banks and polux trees.</KeitetsuTweaks_Section_Biotech_Desc>
     <KeitetsuTweaks_Section_Anomaly>Anomaly</KeitetsuTweaks_Section_Anomaly>
+    <KeitetsuTweaks_Section_Anomaly_Desc>The monolith and obelisks, harbinger trees and anomaly filth.</KeitetsuTweaks_Section_Anomaly_Desc>
     <KeitetsuTweaks_Section_Odyssey>Odyssey</KeitetsuTweaks_Section_Odyssey>
+    <KeitetsuTweaks_Section_Odyssey_Desc>Archean trees.</KeitetsuTweaks_Section_Odyssey_Desc>
 
     <!-- Items and food -->
     <KeitetsuTweaks_stackableChunks>Stackable chunks</KeitetsuTweaks_stackableChunks>
@@ -28,7 +49,7 @@
     <KeitetsuTweaks_lessDesirableLongTermFood>Less desirable long-term food</KeitetsuTweaks_lessDesirableLongTermFood>
     <KeitetsuTweaks_lessDesirableLongTermFood_Desc>Colonists only eat packaged survival meals and pemmican when nothing better is around, so they stay in stock for caravans.</KeitetsuTweaks_lessDesirableLongTermFood_Desc>
     <KeitetsuTweaks_tableSearchRadius>Table search radius</KeitetsuTweaks_tableSearchRadius>
-    <KeitetsuTweaks_tableSearchRadius_Desc>Colonists walk further to find a table for their meal. Takes effect immediately.</KeitetsuTweaks_tableSearchRadius_Desc>
+    <KeitetsuTweaks_tableSearchRadius_Desc>Colonists walk further to find a table for their meal.</KeitetsuTweaks_tableSearchRadius_Desc>
     <KeitetsuTweaks_tableSearchRadiusValue>Search radius: {0} cells</KeitetsuTweaks_tableSearchRadiusValue>
     <KeitetsuTweaks_tableSearchRadiusValue_Desc>How far colonists look for a table. Vanilla is 32 cells for most food.</KeitetsuTweaks_tableSearchRadiusValue_Desc>
 
@@ -52,9 +73,9 @@
 
     <!-- Rooms and filth -->
     <KeitetsuTweaks_roomStatThresholds>Room stat thresholds: {0}</KeitetsuTweaks_roomStatThresholds>
-    <KeitetsuTweaks_roomStatThresholds_Desc>Scales the impressiveness, wealth and beauty a room needs for each level ("decent", "very impressive" ...). Lower values make good rooms easier to reach. 100% is vanilla. Takes effect immediately.</KeitetsuTweaks_roomStatThresholds_Desc>
+    <KeitetsuTweaks_roomStatThresholds_Desc>Scales the impressiveness, wealth and beauty a room needs for each level ("decent", "very impressive" ...). Lower values make good rooms easier to reach. 100% is vanilla.</KeitetsuTweaks_roomStatThresholds_Desc>
     <KeitetsuTweaks_roomSpaceThresholds>Room space thresholds: {0}</KeitetsuTweaks_roomSpaceThresholds>
-    <KeitetsuTweaks_roomSpaceThresholds_Desc>Scales the space a room needs for each level ("average-sized", "spacious" ...). 100% is vanilla. Takes effect immediately.</KeitetsuTweaks_roomSpaceThresholds_Desc>
+    <KeitetsuTweaks_roomSpaceThresholds_Desc>Scales the space a room needs for each level ("average-sized", "spacious" ...). 100% is vanilla.</KeitetsuTweaks_roomSpaceThresholds_Desc>
     <KeitetsuTweaks_filthVanishes>Filth vanishes with rain and time</KeitetsuTweaks_filthVanishes>
     <KeitetsuTweaks_filthVanishes_Desc>Rain washes away all filth, and filth that would last 15 days or more vanishes after 14 to 15 days.</KeitetsuTweaks_filthVanishes_Desc>
     <KeitetsuTweaks_filthVanishesAnomaly>Filth vanishes: also gray flesh and revenant filth</KeitetsuTweaks_filthVanishesAnomaly>
