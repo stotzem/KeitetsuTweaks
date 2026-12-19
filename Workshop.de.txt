@@ -157,11 +157,11 @@ Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
 [*]Deutsch (von mir)
 [/list]
 Übersetzungen in weitere Sprachen sind willkommen.
-Eröffne einfach einen Pull Request auf Codeberg!
+Eröffne einfach einen Pull Request auf GitHub!
 
 [h2]Mitmachen[/h2]
-Fehlerberichte, Ideen und Pull Requests sind auf [url=https://codeberg.org/stotzem/KeitetsuTweaks]Codeberg[/url] willkommen, oder schreib unten einen Kommentar.
+Fehlerberichte, Ideen und Pull Requests sind auf [url=https://github.com/stotzem/KeitetsuTweaks]GitHub[/url] willkommen, oder schreib unten einen Kommentar.
 
 Lizenz: MIT. Du darfst die Mod frei verwenden, verändern und weitergeben, solange du die Urheber nennst.
 
-[url=https://codeberg.org/stotzem/KeitetsuTweaks]Codeberg-Repository / Quellcode[/url]
+[url=https://github.com/stotzem/KeitetsuTweaks]GitHub-Repository / Quellcode[/url]

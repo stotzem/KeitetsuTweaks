@@ -26,7 +26,7 @@ People, World, DLCs); DLC sections only show up when the DLC is active.
 The settings explain each tweak below its option.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854556883) ·
-[Source on Codeberg](https://codeberg.org/stotzem/KeitetsuTweaks)
+[Source on GitHub](https://github.com/stotzem/KeitetsuTweaks)
 
 ## Known limitations
 
@@ -99,7 +99,7 @@ Adjust the Mods path if RimWorld is installed elsewhere.
 ## Contributing
 
 Bug reports, ideas and pull requests are welcome on
-[Codeberg](https://codeberg.org/stotzem/KeitetsuTweaks), or leave a comment on the Steam Workshop page.
+[GitHub](https://github.com/stotzem/KeitetsuTweaks), or leave a comment on the Steam Workshop page.
 Translations into other languages are welcome too: add `Languages/<Language>/` and open a pull request.
 
 ## Credits and license

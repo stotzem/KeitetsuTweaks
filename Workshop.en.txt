@@ -157,11 +157,11 @@ Together with [i]Filth vanishes with rain and time[/i]
 [*]German (by me)
 [/list]
 Translations into other languages are welcome.
-Just open a pull request on Codeberg!
+Just open a pull request on GitHub!
 
 [h2]Contributing[/h2]
-Bug reports, ideas and pull requests are welcome on [url=https://codeberg.org/stotzem/KeitetsuTweaks]Codeberg[/url], or leave a comment below.
+Bug reports, ideas and pull requests are welcome on [url=https://github.com/stotzem/KeitetsuTweaks]GitHub[/url], or leave a comment below.
 
 License: MIT. You may use, modify and share the mod freely, as long as you give credit.
 
-[url=https://codeberg.org/stotzem/KeitetsuTweaks]Codeberg Repository / Source[/url]
+[url=https://github.com/stotzem/KeitetsuTweaks]GitHub Repository / Source[/url]
